@@ -18,3 +18,10 @@ Open items waiting for Ahmed. Add new items at the bottom. Ahmed writes his answ
 - Options: (a) keep everything off for clients until written confirmation from Alibaba and Kling; (b) approve a draft email to Alibaba and Kling asking for written commercial-use terms (I prepare it, you approve before anything is sent); (c) pick a route with clear terms.
 - Mouza recommendation: (a) now, and (b) this week. No model is enabled and nothing is bought.
 - Ahmed's answer: ____
+
+## Watcher triage 368-376 (Mouza, 2 Dec 2026): three answers needed from Ahmed
+- 375 and 376 (this repo): CLOSED. The repo and all expected files are visible.
+- 371-373 (director_ai_system_prompt.md): the file stops at "Keep exact product details: brand name,". Either the file is cut off, or the rest was never saved. Ahmed: please confirm the end of the file, or re-send the full text. Ahmed's answer: ____
+- 369 (Claire's Higgsfield summary): the summary text was never saved to any record, so it cannot be checked. Options: (a) Ahmed pastes it back into the mouza project, or (b) Claire writes a new summary, labelled as a new deliverable, for review. Mouza recommendation: (b) once the reference file is readable in full. Ahmed's answer: ____
+- 368 ("Watcher: 2 events"): the two event ids are not in the log or KB. Ahmed: please send the ids. Ahmed's answer: ____
+- Nothing has been bought, sent or changed. Daniel's re-check of 371-373 waits for the midnight UTC reset and Ahmed's answer.
