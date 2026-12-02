@@ -11,3 +11,10 @@ Open items waiting for Ahmed. Add new items at the bottom. Ahmed writes his answ
 - Task 360 (Higgsfield endpoint list vs licence gate) is waiting in review for over 2 hours. Task 385 (Generate button price rules) failed with LimitReached (webb at 1,500,306 of 1,500,000 tokens).
 - No new work assigned. Retrying or reviewing now would hit the same limit. Daniel re-runs 360 and 385 after the midnight UTC reset, Majid reviews them after that.
 - Same decision as above: wait for the reset (recommended), or approve the fallback plan if the limit keeps being hit. Ahmed's answer: ____
+
+## Licence gap for the AI video studio: Wan 3.0, Kling and Nano Banana (Mouza, 2 Dec 2026)
+- What happened: the licence sheet (task 386, docs/386-noura-licence-sheet-wan-kling-nano-banana.md) finds none of the four model routes clearly allowed for paying clients. Wan 3.0 is UNVERIFIED (an Alibaba Model Studio snippet says "no commercial purpose"). Kling 3.0 is RESTRICTED (written permission or paid membership). Kling 4.0 and Nano Banana are UNVERIFIED.
+- Prices are checked on public pages (task 387): Wan 3.0 $0.20/s at 1080p on fal; Kling 4.0 $0.235/s at 1080p on fal; Nano Banana $0.0398 per image, no 1080p tier.
+- Options: (a) keep everything off for clients until written confirmation from Alibaba and Kling; (b) approve a draft email to Alibaba and Kling asking for written commercial-use terms (I prepare it, you approve before anything is sent); (c) pick a route with clear terms.
+- Mouza recommendation: (a) now, and (b) this week. No model is enabled and nothing is bought.
+- Ahmed's answer: ____
