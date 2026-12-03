@@ -50,3 +50,12 @@ Open items waiting for Ahmed. Add new items at the bottom. Ahmed writes his answ
 - Nothing has been cloned, run or changed yet. Ahmed's answer: ____
 
 - ProAds studio page (Daniel, task 583): Alia's approved clip is not in the project yet, and the Undercover artifact was not found. The clip slot is empty and no test render is shipped. Ahmed: please point to the Undercover artifact and approve the six showcase clips (docs/582) before any generation, or send the approved clip. Nothing will be generated without your approval.
+
+## proAds studio page: consolidated blockers (Daniel, for Mouza, 3 Dec 2026): four asks for Ahmed
+- Status: page NOT built, NOTHING committed to studio-ui, NOTHING merged to main. Nothing run, no generation, nothing paid.
+- 1. Token scope: the office GitHub token can read amsshk/proads-gen on the default branch (root and docs/ list fine), but the api.py read returns 404 and the tools cannot select a ref. Ask: confirm the token/app can see amsshk/proads-gen including the api-layer branch, with write access for studio-ui.
+- 2. api-layer branch: api.py is not readable from the office tooling, so the three routes (POST /api/generate, GET /api/status/:id, GET /api/result/:id) cannot be confirmed. Ask: confirm the api-layer branch exists and paste its route list, or upload api.py.
+- 3. Artifact export: the Claude artifact (https://claude.ai/artifact/SHPku1Wg7FWgK7B7ZtLLMM) returns no markup via web_read. Ask: export its HTML/CSS and upload it to proads-video-generation-workflow.
+- 4. File upload: proads-ui-functional.html is not in the task attachments or in the proads-video-generation-workflow folder (files listed: proads-studio.html, README, project.json, needs-ahmed.md, docs/*). Ask: upload it to the project.
+- Write path test: not possible from this agent. The tools here can only write to inbox/ and needs-ahmed.md in studio-docs; there is no git branch or commit tool for amsshk/proads-gen. A harmless branch push to studio-ui needs either a git write tool for Daniel or Alia's GitHub write access fixed (see task 583).
+- Ahmed's answer: ____
