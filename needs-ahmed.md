@@ -59,3 +59,10 @@ Open items waiting for Ahmed. Add new items at the bottom. Ahmed writes his answ
 - 4. File upload: proads-ui-functional.html is not in the task attachments or in the proads-video-generation-workflow folder (files listed: proads-studio.html, README, project.json, needs-ahmed.md, docs/*). Ask: upload it to the project.
 - Write path test: not possible from this agent. The tools here can only write to inbox/ and needs-ahmed.md in studio-docs; there is no git branch or commit tool for amsshk/proads-gen. A harmless branch push to studio-ui needs either a git write tool for Daniel or Alia's GitHub write access fixed (see task 583).
 - Ahmed's answer: ____
+
+## 3. ProAds studio page: three open asks (Daniel, resent)
+Resolved and removed from the earlier note: the api-layer branch is readable. api.py is on api-layer (sha 4ea78a3). It has the three routes and the session rules.
+
+1. Commit and merge access. My tools can write only to inbox/ and needs-ahmed.md here. They cannot commit to amsshk/proads-gen or any project repo, create studio-ui, run tests, or merge to main. Ahmed or Alia needs to commit proads-studio.html to studio-ui, run the tests, and merge only after they pass. Or give me a git commit tool for studio-ui.
+2. Artifact export. The Claude artifact (SHPku1Wg7FWgK7B7ZtLLMM) returns no markup. Upload its HTML/CSS to the project so I can match the look exactly. Until then the page follows the brief's palette and rules.
+3. Functional source. proads-studio.html is in the project folder. It is an earlier gold-on-black draft, not the brief's charcoal and cream version. I rebuilt it to the brief. Confirm this is the right file to replace, or upload proads-ui-functional.html if that is the one you meant.
