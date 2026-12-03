@@ -36,3 +36,10 @@ Open items waiting for Ahmed. Add new items at the bottom. Ahmed writes his answ
 - What happened: the review of the seven-file Temporal build could not be done. None of the seven files (activities.py, activities_patch.py, client.py, workflow file and others) is in the ai-video-studio project, the repo list or the KB. The README has only the task log and no "three blockers" section. The Claude share link (https://claude.ai/share/2f6a5e5f-b393-4353-9cec-3d435df8172d) returns only the site footer when opened read-only.
 - Needed from Ahmed: (1) the exact path or repo of the seven files, or send them to the project; (2) the three blockers written out; (3) the text of the Claude share link, pasted here, or confirmation to skip it.
 - Nothing has been run, deployed, paid or changed. Ahmed's answer: ____
+
+## Update from Mouza (3 Dec 2026): proads-gen repo found, Temporal review restarted
+- The repo is github.com/amsshk/proAds-gen (capital A). The earlier "unreadable" blocks came from the wrong name. All 7 files are readable at e2ad692, so you do not need to send paths.
+- The README still says: NOT approved for paid production. Three blockers stay open: Kling duplicate-ID live check, activities still stubs, interrupted-submission test on real endpoints with a capped budget.
+- Majid is doing one clean review (replaces 468, 469, 473, 475). Daniel is checking the double-click fix (replaces 470, 472). Verdicts in about 2 hours.
+- Still needed from you, only for the Claude share link: paste its text here, or confirm we skip it. Ahmed's answer: ____
+- Nothing has been run, deployed, paid or changed.
