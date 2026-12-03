@@ -71,3 +71,8 @@ Resolved and removed from the earlier note: the api-layer branch is readable. ap
 - APPROVAL NEEDED: Create and commit a new branch `studio-ui` on amsshk/proAds-gen (from api-layer) with the real frontend against /api/generate, /api/status/:id, /api/result/:id. Nothing merged to main. Needs write access (git push) for Daniel.
 - UNBLOCK STEP FOR AHMED (not an approval, a run): on a machine with Docker: `git clone -b api-layer https://github.com/amsshk/proAds-gen && cd proAds-gen && bash scripts/dev_up.sh`, then press Generate twice quickly and check localhost:8233 for ONE workflow and ONE hold. Send the result or `docker compose -f docker-compose.dev.yml logs api worker`.
 - Not run: live_generate.py, live_via_api.py. /opt/capi untouched. No spend.
+
+## Watcher fix blocked: one path needed (Mouza, 3 Dec 2026)
+- What happened: the watcher stale-review loop keeps creating wrappers (latest: task 590 'Watcher: 2 events'). The fix is written (outbox/2026-12-03-0200-mouza-watcher-wrapper-loop.md), but Daniel cannot find the watcher source file (inbox/2026-12-03-1000-webb-watcher-wrapper-fix.md). It is not in studio-docs, the GitHub repos or the mouza project.
+- Needed from Ahmed: the path (repo and file, or server path) of the office module that creates "Watcher: N events" tasks. Once we have it, Daniel applies the fix and Majid runs the 7 tests.
+- Until then: no review or close-out on wrappers, no re-queue. Nothing has been run, spent or changed. Ahmed's answer: ____
