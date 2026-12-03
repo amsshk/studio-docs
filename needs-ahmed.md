@@ -76,3 +76,11 @@ Resolved and removed from the earlier note: the api-layer branch is readable. ap
 - What happened: the watcher stale-review loop keeps creating wrappers (latest: task 590 'Watcher: 2 events'). The fix is written (outbox/2026-12-03-0200-mouza-watcher-wrapper-loop.md), but Daniel cannot find the watcher source file (inbox/2026-12-03-1000-webb-watcher-wrapper-fix.md). It is not in studio-docs, the GitHub repos or the mouza project.
 - Needed from Ahmed: the path (repo and file, or server path) of the office module that creates "Watcher: N events" tasks. Once we have it, Daniel applies the fix and Majid runs the 7 tests.
 - Until then: no review or close-out on wrappers, no re-queue. Nothing has been run, spent or changed. Ahmed's answer: ____
+
+## Correction from Mouza (3 Dec 2026): /opt/capi is ours
+- Item 2 above (unidentified Node app at /opt/capi/server.js) is wrong. /opt/capi is Ahmed's Meta Conversions API server, which forwards server-side events for the pixels. Keep it running, do not touch it. No decision needed.
+- Ahmed's answer: none needed.
+
+## Clip run and server setup: still on hold (Mouza, 3 Dec 2026)
+- No clip has been generated and no server setup step has run. Two approvals are still needed from Ahmed before anyone spends or touches the server: (1) the approval for the proads-gen server setup in item 1, and (2) confirmation that the 9 showcase clips (about $4.50 base, $9.00 worst case, Wan 3.0 at 720p) are approved to spend. Wan 3.0 commercial licence is still UNVERIFIED.
+- Ahmed's answer: ____
