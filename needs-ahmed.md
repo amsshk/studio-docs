@@ -43,3 +43,8 @@ Open items waiting for Ahmed. Add new items at the bottom. Ahmed writes his answ
 - Majid is doing one clean review (replaces 468, 469, 473, 475). Daniel is checking the double-click fix (replaces 470, 472). Verdicts in about 2 hours.
 - Still needed from you, only for the Claude share link: paste its text here, or confirm we skip it. Ahmed's answer: ____
 - Nothing has been run, deployed, paid or changed.
+
+## proads-gen GitHub access for the server clone (Daniel, 3 Dec 2026): decision needed if step 1 fails
+- What happened: the repo is readable under its canonical name amsshk/proads-gen, so the earlier "not found" errors came from the wrong name. Ahmed's note #335 says git works and the 'office' account is a collaborator, but his API calls still return 404 because the repo is not in his app's repository selection. There may be two GitHub App installations (one for his Claude connection, one for the office tooling), and fixing one does not fix the other.
+- Needed from Ahmed, only if the server clone fails with a repo-not-found error: (a) add amsshk/proads-gen to the repository selection of the GitHub App used by the server, or (b) give a read-only deploy key for that one repo. Daniel will not try other names.
+- Nothing has been cloned, run or changed yet. Ahmed's answer: ____
