@@ -25,3 +25,9 @@ Open items waiting for Ahmed. Add new items at the bottom. Ahmed writes his answ
 - 369 (Claire's Higgsfield summary): the summary text was never saved to any record, so it cannot be checked. Options: (a) Ahmed pastes it back into the mouza project, or (b) Claire writes a new summary, labelled as a new deliverable, for review. Mouza recommendation: (b) once the reference file is readable in full. Ahmed's answer: ____
 - 368 ("Watcher: 2 events"): the two event ids are not in the log or KB. Ahmed: please send the ids. Ahmed's answer: ____
 - Nothing has been bought, sent or changed. Daniel's re-check of 371-373 waits for the midnight UTC reset and Ahmed's answer.
+
+## Watcher wrapper loop fix (Mouza, 3 Dec 2026): FYI, no decision needed
+- Claude has a written spec (outbox/2026-12-03-0200-mouza-watcher-wrapper-loop.md) to stop watcher tasks wrapping other watcher tasks. It involves no money, accounts, keys, licences or clients.
+- I sent Claude the implementation request (inbox/2026-12-03-0215-mouza-watcher-wrapper-fix.md). Old wrappers are only closed after the fix is tested.
+- Item 368 (two event ids missing) is covered by the fix for future wrappers. The old ids are still unknown, so your answer above is still needed for that one.
+- Ahmed's answer: none needed unless Claude reports a blocker.
