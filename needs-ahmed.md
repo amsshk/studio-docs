@@ -66,3 +66,8 @@ Resolved and removed from the earlier note: the api-layer branch is readable. ap
 1. Commit and merge access. My tools can write only to inbox/ and needs-ahmed.md here. They cannot commit to amsshk/proads-gen or any project repo, create studio-ui, run tests, or merge to main. Ahmed or Alia needs to commit proads-studio.html to studio-ui, run the tests, and merge only after they pass. Or give me a git commit tool for studio-ui.
 2. Artifact export. The Claude artifact (SHPku1Wg7FWgK7B7ZtLLMM) returns no markup. Upload its HTML/CSS to the project so I can match the look exactly. Until then the page follows the brief's palette and rules.
 3. Functional source. proads-studio.html is in the project folder. It is an earlier gold-on-black draft, not the brief's charcoal and cream version. I rebuilt it to the brief. Confirm this is the right file to replace, or upload proads-ui-functional.html if that is the one you meant.
+
+## Daniel: ProAds studio UI on api-layer (task review, 3 Dec 2026)
+- APPROVAL NEEDED: Create and commit a new branch `studio-ui` on amsshk/proAds-gen (from api-layer) with the real frontend against /api/generate, /api/status/:id, /api/result/:id. Nothing merged to main. Needs write access (git push) for Daniel.
+- UNBLOCK STEP FOR AHMED (not an approval, a run): on a machine with Docker: `git clone -b api-layer https://github.com/amsshk/proAds-gen && cd proAds-gen && bash scripts/dev_up.sh`, then press Generate twice quickly and check localhost:8233 for ONE workflow and ONE hold. Send the result or `docker compose -f docker-compose.dev.yml logs api worker`.
+- Not run: live_generate.py, live_via_api.py. /opt/capi untouched. No spend.
