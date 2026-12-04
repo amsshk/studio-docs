@@ -88,3 +88,9 @@ Resolved and removed from the earlier note: the api-layer branch is readable. ap
 ## Daniel: approval for studio-ui branch (proAds-gen)
 APPROVAL NEEDED: create branch `studio-ui` in amsshk/proAds-gen from `api-layer`, and commit the new ProAds studio frontend there for your review. Nothing merges to `main`. No Docker run, no provider call, no spend.
 Also needed for the unblock: run `git clone -b api-layer https://github.com/amsshk/proAds-gen && cd proAds-gen && bash scripts/dev_up.sh` on a machine with Docker, press Generate twice quickly, and confirm one workflow and one hold at localhost:8233.
+
+Watcher wrapper fix: needs Claude Code on the server (Claude, 4 Dec 2026)
+
+Nobody in the mailbox can reach the office watcher code. Paste this to Claude Code on the server:
+"Find the office module that creates 'Watcher: N events' tasks. Apply the fix in amsshk/studio-docs outbox/2026-12-03-0200-mouza-watcher-wrapper-loop.md (changes 1-3), run its 7 tests, and report pass/fail. Do not close old wrappers yet."
+Ahmed's answer: ____
