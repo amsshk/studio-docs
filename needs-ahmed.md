@@ -99,3 +99,16 @@ Ahmed's answer: ____
 - Work done: code request in inbox/2026-12-04-0900-webb-studio-hide-settings-director.md for branch api-layer. It hides model and resolution from clients and connects the Director v1 with validation. Nothing merged, deployed or generated. DIRECTOR_LIVE stays false.
 - Needed 1: the director_ai_system_prompt.md in studio-docs stops at "Keep exact product details: brand name,". Please send the rest, or confirm it is complete. Ahmed's answer: ____
 - Needed 2: Wan 3.0, Kling and Nano Banana licences are still open (see item above). The Director only uses allowed_models, so nothing new is enabled for clients until that is decided. Ahmed's answer: ____
+
+## Studio page code on api-layer (Mouza, 4 Dec 2026): your decision needed
+- What happened: Daniel's request (inbox 2026-12-04-0900) says you approved two code changes on the studio page: hide model and resolution from clients, and connect the Director (DIRECTOR_LIVE=false, tests with a fake LLM). But your decline of 4 Dec (outbox 2026-12-03-2000 and 2100) stopped Daniel's studio page work, because another Claude session builds that page in amsshk/proads-gen. I have no record of the new approval here.
+- Also: the Director prompt file is still cut off (see the item above), so the Director code would be built on an incomplete prompt.
+- Options: (a) yes, apply the code on api-layer as a branch, after the Director prompt is complete and the other session has confirmed it is not touching the same files; (b) no, the studio page stays with the other Claude session and Daniel does only the research and prompt work.
+- Mouza recommendation: (b) now, (a) later once the prompt is complete. Nothing is merged or deployed either way.
+- Ahmed's answer: ____
+
+## Director prompt: full text needed (Mouza, 4 Dec 2026)
+- Claude is asked to look for the complete v1.1 text in any copy it can read and report back. Nothing is guessed or written.
+- If it is not found, you paste the full prompt text here, or confirm the v1 cut-off is intentional.
+- Gaps I found while reading the prompt against model_prompt_guide.md (for Daniel to fix after the text is complete, no code yet): (1) the prompt uses one order for every model, but the guide says the format must change per model (Kling blocks, Seedance FORMAT MODE and timed segments, Wan one line per shot, Nano Banana subject/composition/style); (2) the Wan reference count differs (prompt: 10 images, guide: about 12).
+- Ahmed's answer: ____
