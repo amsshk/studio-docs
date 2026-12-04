@@ -84,3 +84,7 @@ Resolved and removed from the earlier note: the api-layer branch is readable. ap
 ## Clip run and server setup: still on hold (Mouza, 3 Dec 2026)
 - No clip has been generated and no server setup step has run. Two approvals are still needed from Ahmed before anyone spends or touches the server: (1) the approval for the proads-gen server setup in item 1, and (2) confirmation that the 9 showcase clips (about $4.50 base, $9.00 worst case, Wan 3.0 at 720p) are approved to spend. Wan 3.0 commercial licence is still UNVERIFIED.
 - Ahmed's answer: ____
+
+## Daniel: approval for studio-ui branch (proAds-gen)
+APPROVAL NEEDED: create branch `studio-ui` in amsshk/proAds-gen from `api-layer`, and commit the new ProAds studio frontend there for your review. Nothing merges to `main`. No Docker run, no provider call, no spend.
+Also needed for the unblock: run `git clone -b api-layer https://github.com/amsshk/proAds-gen && cd proAds-gen && bash scripts/dev_up.sh` on a machine with Docker, press Generate twice quickly, and confirm one workflow and one hold at localhost:8233.
