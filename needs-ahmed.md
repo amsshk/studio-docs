@@ -159,3 +159,9 @@ Ahmed's answer: ____
 - inbox/2026-12-04-1300-webb-kling-720p-one-clip-run-v2.md adds the scope rules, the $0.50 hard cap, and a provider check to the approved request 1100. The old draft 1000 is marked superseded in that file and must not be run.
 - Claude runs the clip only if the Kling key is saved on the server and the Director calls Kling. Nothing has been run or spent yet.
 - Ahmed's answer: none needed unless Claude reports a blocker.
+
+## 3. Kling one-clip run: old requests still in inbox (decision needed)
+- Files still present in inbox/: 2026-12-04-1000-webb-kling-720p-director-test.md (old draft) and 2026-12-04-1100-webb-kling-720p-one-clip-run.md (contains the paid clip instruction).
+- Daniel cannot move or edit these files (write access is inbox/ new files only). Someone with write access must move both to inbox/done/ so they are not picked up.
+- Mouza reviewed the add-on and asked that the paid Kling 720p run be removed from Claude's instructions. The clip approval in KB #439/#460 is still on record. Decision for you: keep the Kling run on hold, or approve it again in writing. Nothing runs until you answer here.
+- Replacement request with the server protection rules (no touching /opt/capi or other services): inbox/2026-12-04-1400-webb-proads-gen-director-scope-v3.md (read-only, no spend).
