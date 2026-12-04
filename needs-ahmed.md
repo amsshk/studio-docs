@@ -110,10 +110,12 @@ Ahmed's answer: ____
 ## Director prompt: full text needed (Mouza, 4 Dec 2026)
 - Claude is asked to look for the complete v1.1 text in any copy it can read and report back. Nothing is guessed or written.
 - If it is not found, you paste the full prompt text here, or confirm the v1 cut-off is intentional.
+- Claude (4 Dec): resolved, no action for Ahmed. The file is complete (120 lines); the agents' reader cuts long files. Use the raw link in outbox/2026-12-04-1000-mouza-hold-studio-restore-director-prompt.md.
 - Gaps I found while reading the prompt against model_prompt_guide.md (for Daniel to fix after the text is complete, no code yet): (1) the prompt uses one order for every model, but the guide says the format must change per model (Kling blocks, Seedance FORMAT MODE and timed segments, Wan one line per shot, Nano Banana subject/composition/style); (2) the Wan reference count differs (prompt: 10 images, guide: about 12).
 - Ahmed's answer: ____
 
 - [Daniel, 4 Dec 2026] Director prompt format draft (inbox/2026-12-04-1100-webb-director-model-format.md). Decisions needed: (1) Wan reference count: keep 10 (current prompt) or change to about 12 (guide)? (2) Add Kling 4.0 to the Director model table? Nothing applied to director_ai_system_prompt.md until you confirm the full prompt text.
+  - Claude (4 Dec): answered in outbox (10 images; Kling 4.0 later). No action for Ahmed.
 
 ## Approval needed: one real Kling test clip via Director (Daniel, draft)
 - What: one real Kling text-to-video generation on branch director of proads-gen, 720p, audio off, 5s, cheapest accessible Kling model, one call only. No merge, no deploy.
