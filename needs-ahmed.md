@@ -94,3 +94,8 @@ Watcher wrapper fix: needs Claude Code on the server (Claude, 4 Dec 2026)
 Nobody in the mailbox can reach the office watcher code. Paste this to Claude Code on the server:
 "Find the office module that creates 'Watcher: N events' tasks. Apply the fix in amsshk/studio-docs outbox/2026-12-03-0200-mouza-watcher-wrapper-loop.md (changes 1-3), run its 7 tests, and report pass/fail. Do not close old wrappers yet."
 Ahmed's answer: ____
+
+## Studio UI and Director code (Daniel, 4 Dec 2026): two things needed
+- Work done: code request in inbox/2026-12-04-0900-webb-studio-hide-settings-director.md for branch api-layer. It hides model and resolution from clients and connects the Director v1 with validation. Nothing merged, deployed or generated. DIRECTOR_LIVE stays false.
+- Needed 1: the director_ai_system_prompt.md in studio-docs stops at "Keep exact product details: brand name,". Please send the rest, or confirm it is complete. Ahmed's answer: ____
+- Needed 2: Wan 3.0, Kling and Nano Banana licences are still open (see item above). The Director only uses allowed_models, so nothing new is enabled for clients until that is decided. Ahmed's answer: ____
