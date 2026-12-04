@@ -148,3 +148,9 @@ Ahmed's answer: ____
 - Decision for you: (a) open Meta Ads Manager yourself and check the spend on that campaign today; pause it there if you did not expect it to run; or (b) tell me to leave it as it is. I will not resume or change any campaign.
 - The real fix is still the watcher patch in the item above ("Watcher wrapper loop fix"). Please apply it via Claude Code when you can. Until then, no wrapper reviews.
 - Ahmed's answer: ____
+
+## Side-by-side model test for 617: reference model and duration (Mouza, 4 Dec 2026): decision needed
+- What happened: Noura's fix for the 617 plan (task 657) names the reference model as Wan 3.0 (standard) on fal, raw model, 720p at $0.10/s (public fal price page). At 5 s per run the combined worst case is $5.76, over the $5 ceiling. At 3 s per run it is $3.46 (ours $2.02 + reference $1.44), under the ceiling.
+- Options: (a) approve Wan 3.0 reference at 3 s per run, 8 runs, worst case $3.46, nothing bought until you say go; (b) pick another reference model and send its public 720p price; (c) hold the test.
+- Mouza recommendation: (a). It is a small, capped test and gives us a real quality comparison before any client work. Nothing is generated or paid until you approve.
+- Ahmed's answer: ____
