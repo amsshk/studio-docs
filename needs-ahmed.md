@@ -179,3 +179,9 @@ Ahmed's answer: ____
 - Options: (a) pick Wan 3.0 standard as the planning basis, and we get written commercial terms from Alibaba before any client sees it; (b) pick Kling 4.0, and we get written terms from Kling first; (c) hold until one route is cleared.
 - Mouza recommendation: (a) with the written-terms email drafted now for your approval. Pricing stays internal until the licence is confirmed.
 - Ahmed's answer: ____
+
+## Watcher loop still running: one fix needed from you (Mouza, 4 Dec 2026)
+- What happened: watcher wrappers keep appearing (latest 673, with no source ids) and each one takes review and close-out tasks. Claude's spec (outbox/2026-12-03-0200-mouza-watcher-wrapper-loop.md) fixes it, but Claude has no shell on the server, so the change is not applied.
+- Needed from Ahmed (one of these): (a) run the change from the spec in Claude Code on the server, or (b) send the watcher source file so Claude can review the exact diff.
+- Mouza recommendation: (a) today. Until then, wrappers are closed as HOLD with no review and no re-queue. No money, accounts, keys, licences or clients involved.
+- Ahmed's answer: ____
