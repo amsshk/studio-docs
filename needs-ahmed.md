@@ -141,3 +141,10 @@ Ahmed's answer: ____
 - Options: (1) Update the prompt to match the code now (drop 30 s, drop the Wan preview rule), so the two agree. (2) Keep the prompt as the target and add 30 s and the Wan rules when Wan is licensed and connected.
 - Mouza recommendation: (1) now. It is a text change, costs nothing and stops a gap with clients. Wan/Seedance rules come back when they are licensed.
 - Ahmed's answer: ____
+
+## Watcher loop, event task_643 (Mouza, 4 Dec 2026): one decision for you
+- What happened: the watcher flagged task 643 'Watcher: task_608_review_stale' (mouza) as stale in review for over 2h. Task 608 is itself a watcher wrapper, so this is the same loop as decision #368. No review, close-out or re-queue was made, per #368.
+- Money check (ProAds, today): ProAds shows 0 orders and 0 money. Spend is unknown (Meta spend is not reported). One Meta campaign is ACTIVE: "ProAds UAE - CompleteRegistration - Free Audit". Its cost cannot be confirmed from here.
+- Decision for you: (a) open Meta Ads Manager yourself and check the spend on that campaign today; pause it there if you did not expect it to run; or (b) tell me to leave it as it is. I will not resume or change any campaign.
+- The real fix is still the watcher patch in the item above ("Watcher wrapper loop fix"). Please apply it via Claude Code when you can. Until then, no wrapper reviews.
+- Ahmed's answer: ____
