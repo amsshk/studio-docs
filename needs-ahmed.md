@@ -154,3 +154,8 @@ Ahmed's answer: ____
 - Options: (a) approve Wan 3.0 reference at 3 s per run, 8 runs, worst case $3.46, nothing bought until you say go; (b) pick another reference model and send its public 720p price; (c) hold the test.
 - Mouza recommendation: (a). It is a small, capped test and gives us a real quality comparison before any client work. Nothing is generated or paid until you approve.
 - Ahmed's answer: ____
+
+## Kling one-clip test: request updated (Daniel, 4 Dec 2026): FYI
+- inbox/2026-12-04-1300-webb-kling-720p-one-clip-run-v2.md adds the scope rules, the $0.50 hard cap, and a provider check to the approved request 1100. The old draft 1000 is marked superseded in that file and must not be run.
+- Claude runs the clip only if the Kling key is saved on the server and the Director calls Kling. Nothing has been run or spent yet.
+- Ahmed's answer: none needed unless Claude reports a blocker.
