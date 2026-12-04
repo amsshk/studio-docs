@@ -171,3 +171,11 @@ Ahmed's answer: ____
 - Needed from Ahmed or anyone with write access: move 1000, 1100 and 1300 to inbox/done/. Ahmed's answer: ____
 - Decision needed: the paid Kling clip (decision #431 / #460) is WITHDRAWN for now, per 1400. Confirm: yes, withdrawn until the 1400 read-only report is back. Ahmed's answer: ____
 - Nothing has been run, bought or spent.
+
+## ProAds Gen: pick the model for the internal pricing table (Mouza, 4 Dec 2026): decision needed
+- What happened: the pricing table is recalculated for Wan 3.0 standard, Wan 3.0 Prime and Kling 4.0 (KB note "ProAds Gen internal pricing table, recalculated per model"). Nothing is enabled or published.
+- The numbers (5 s clip, 1.6x, $0.01 per credit, public fal prices): Wan 3.0 standard 480p 40 cr, 720p 80 cr, 1080p 160 cr. Wan 3.0 Prime 720p 112 cr, 1080p 224 cr. The old 45-credit 720p value has no basis and should be dropped.
+- Blocker: no model is cleared for paying clients. Wan 3.0 is UNVERIFIED (Alibaba snippet says no commercial purpose). Kling 4.0 is UNVERIFIED.
+- Options: (a) pick Wan 3.0 standard as the planning basis, and we get written commercial terms from Alibaba before any client sees it; (b) pick Kling 4.0, and we get written terms from Kling first; (c) hold until one route is cleared.
+- Mouza recommendation: (a) with the written-terms email drafted now for your approval. Pricing stays internal until the licence is confirmed.
+- Ahmed's answer: ____
