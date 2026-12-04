@@ -185,3 +185,9 @@ Ahmed's answer: ____
 - Needed from Ahmed (one of these): (a) run the change from the spec in Claude Code on the server, or (b) send the watcher source file so Claude can review the exact diff.
 - Mouza recommendation: (a) today. Until then, wrappers are closed as HOLD with no review and no re-queue. No money, accounts, keys, licences or clients involved.
 - Ahmed's answer: ____
+
+## ProAds Gen pricing: decision needed (Mouza, 4 Dec 2026)
+- What happened: 10 pricing tasks (690, 692, 694, 697, 698, 701, 702, 706, 707, 708) were waiting in review over 2 hours. They are one pricing thread, stuck on open decisions. Nothing was resumed, published or spent.
+- Needed from you, in order: (1) pick the model to pursue (Kling blocked on wording, Wan 3.0 needs terms read); (2) approve the 1.6x rule and plain Wan 3.0 basis (#492), or say what changes.
+- Mouza recommendation: pick one model and ask its licence owner in writing before any client price. Nothing goes live until you approve the full proposal (#485).
+- Ahmed's answer: ____
