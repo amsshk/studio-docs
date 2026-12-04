@@ -114,3 +114,10 @@ Ahmed's answer: ____
 - Ahmed's answer: ____
 
 - [Daniel, 4 Dec 2026] Director prompt format draft (inbox/2026-12-04-1100-webb-director-model-format.md). Decisions needed: (1) Wan reference count: keep 10 (current prompt) or change to about 12 (guide)? (2) Add Kling 4.0 to the Director model table? Nothing applied to director_ai_system_prompt.md until you confirm the full prompt text.
+
+## Approval needed: one real Kling test clip via Director (Daniel, draft)
+- What: one real Kling text-to-video generation on branch director of proads-gen, 720p, audio off, 5s, cheapest accessible Kling model, one call only. No merge, no deploy.
+- Cost: under $0.50 expected (about $0.19 to $0.42 per clip, depending on model). Hard stop if the cost goes above that.
+- Draft instruction: inbox/2026-12-04-1000-webb-kling-720p-director-test.md (not sent to Claude yet).
+- Note: KB #371 asks for two calls with the same external_task_id. This draft uses one clip to keep spend at one generation, as requested. Tell me if you want the two-call version instead.
+- Decision needed: approve (reply "approve kling test") and confirm the Kling key is saved.
