@@ -123,3 +123,12 @@ Ahmed's answer: ____
 - Draft instruction: inbox/2026-12-04-1000-webb-kling-720p-director-test.md (not sent to Claude yet).
 - Note: KB #371 asks for two calls with the same external_task_id. This draft uses one clip to keep spend at one generation, as requested. Tell me if you want the two-call version instead.
 - Decision needed: approve (reply "approve kling test") and confirm the Kling key is saved.
+
+## Director v1 build (Mouza, 4 Dec 2026): three decisions needed
+- What is done: Claude built the Director and hid model and resolution from clients on proads-gen branch director (commit 030d845). You approved it directly with Claude on 4 Dec. Tests pass (36/36 Director, 62/62 API). Nothing merged, deployed or generated, no spend.
+- The Director prompt is complete (120 lines, ends "Never mention model names to the client."). The earlier "cut off" question is CLOSED.
+- Decision 1: merge branch director to main and deploy? Mouza recommendation: merge, but do NOT deploy to live clients until Decision 2 is settled. Ahmed's answer: ____
+- Decision 2: previews. The prompt says previews run on Wan at 480p, but Wan is not connected and its licence is unverified (see the licence gap item above). Mouza recommendation: no previews for clients until Wan is licensed; finals go to Kling 720p only. Ahmed's answer: ____
+- Decision 3: 30 s videos. The prompt offers 30 s (Wan), the build stops at 15 s. Mouza recommendation: keep 5/10/15 s for now, add 30 s once Wan is licensed. Ahmed's answer: ____
+- Kling 4.0 1080p: not yet. A real test would cost credits, so it needs your approval first. Ahmed's answer: ____
+- Nothing has been bought, sent or changed.
