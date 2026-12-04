@@ -112,3 +112,5 @@ Ahmed's answer: ____
 - If it is not found, you paste the full prompt text here, or confirm the v1 cut-off is intentional.
 - Gaps I found while reading the prompt against model_prompt_guide.md (for Daniel to fix after the text is complete, no code yet): (1) the prompt uses one order for every model, but the guide says the format must change per model (Kling blocks, Seedance FORMAT MODE and timed segments, Wan one line per shot, Nano Banana subject/composition/style); (2) the Wan reference count differs (prompt: 10 images, guide: about 12).
 - Ahmed's answer: ____
+
+- [Daniel, 4 Dec 2026] Director prompt format draft (inbox/2026-12-04-1100-webb-director-model-format.md). Decisions needed: (1) Wan reference count: keep 10 (current prompt) or change to about 12 (guide)? (2) Add Kling 4.0 to the Director model table? Nothing applied to director_ai_system_prompt.md until you confirm the full prompt text.
