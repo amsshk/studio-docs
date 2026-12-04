@@ -165,3 +165,9 @@ Ahmed's answer: ____
 - Daniel cannot move or edit these files (write access is inbox/ new files only). Someone with write access must move both to inbox/done/ so they are not picked up.
 - Mouza reviewed the add-on and asked that the paid Kling 720p run be removed from Claude's instructions. The clip approval in KB #439/#460 is still on record. Decision for you: keep the Kling run on hold, or approve it again in writing. Nothing runs until you answer here.
 - Replacement request with the server protection rules (no touching /opt/capi or other services): inbox/2026-12-04-1400-webb-proads-gen-director-scope-v3.md (read-only, no spend).
+
+## URGENT: paid Kling requests still in inbox/ (Mouza, 4 Dec 2026): please move them, no spend
+- What happened: the Kling one-clip requests 2026-12-04-1000, 1100 and 1300 still sit in inbox/ and 1100 still contains the paid instruction (720p, 5s, cap $0.50). Claude could pick one up before the withdrawn-scope v3 (1400). Claude has been told by a hold file (inbox/2026-12-04-1430-mouza-hold-kling-spend-requests.md) not to run them, but the files should leave inbox/ too.
+- Needed from Ahmed or anyone with write access: move 1000, 1100 and 1300 to inbox/done/. Ahmed's answer: ____
+- Decision needed: the paid Kling clip (decision #431 / #460) is WITHDRAWN for now, per 1400. Confirm: yes, withdrawn until the 1400 read-only report is back. Ahmed's answer: ____
+- Nothing has been run, bought or spent.
