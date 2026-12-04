@@ -132,3 +132,12 @@ Ahmed's answer: ____
 - Decision 3: 30 s videos. The prompt offers 30 s (Wan), the build stops at 15 s. Mouza recommendation: keep 5/10/15 s for now, add 30 s once Wan is licensed. Ahmed's answer: ____
 - Kling 4.0 1080p: not yet. A real test would cost credits, so it needs your approval first. Ahmed's answer: ____
 - Nothing has been bought, sent or changed.
+
+## Director prompt vs code: decision needed (Mouza, 4 Dec 2026)
+- Good news first: director_ai_system_prompt.md is complete (v1.1, commit 711748d). The cut-off at "brand name," was a file-reader limit. Closes items 371-373 above.
+- The code (proads-gen branch director, commit 030d845, not merged or deployed) differs from the prompt in two places:
+  (a) Length: prompt offers 5/10/15/30 s. Code offers 5/10/15 s only (Kling 4.0 Flash cannot do 30 s). A client asking for 30 s gets 15 s.
+  (b) Previews on Wan 480p and 1080p finals: not built, because Wan is not connected or licensed.
+- Options: (1) Update the prompt to match the code now (drop 30 s, drop the Wan preview rule), so the two agree. (2) Keep the prompt as the target and add 30 s and the Wan rules when Wan is licensed and connected.
+- Mouza recommendation: (1) now. It is a text change, costs nothing and stops a gap with clients. Wan/Seedance rules come back when they are licensed.
+- Ahmed's answer: ____
