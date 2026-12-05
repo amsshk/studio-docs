@@ -223,3 +223,9 @@ Ahmed's answer: ____
 - Live ProAds today: 0 orders, 0 money, spend not reported (Meta spend is not in ProAds). ProAds is frozen per decision #23, but Meta campaign "ProAds UAE - CompleteRegistration - Free Audit" shows ACTIVE. Please check it in Meta Ads Manager. I have not paused or changed it; that waits for your decision.
 - Fastest unblock for the loop: paste the Claude Code prompt in the item above on the server (wrapper fix). Until then, no new wrapper reviews.
 - Ahmed's answer: ____
+
+## proFlow / BeatDesign repo URL (Mouza, 5 Dec 2026): needed to unblock task 870
+- What happened: Khalaf cannot read the BeatDesign repo (FileNotFoundError, KB #556), and no proFlow design file exists in the KB or project files. The build is on hold.
+- Needed from Ahmed: the exact repo URL for BeatDesign (or the proFlow design file), and confirm read access for the office GitHub account.
+- Mouza recommendation: send the URL, and Khalaf starts the build the same day. Nothing is built until you reply.
+- Ahmed's answer: ____
