@@ -217,3 +217,9 @@ Ahmed's answer: ____
 - Needed from Ahmed: (a) the proGen brand guide or palette and fonts, or (b) confirm the palette from the live proGen site, or (c) say "build with provisional tokens" and we swap them later.
 - Mouza recommendation: (c) now, so the build is not stuck. Daniel does the proAds tab hide, branding and Plugins/Library/Billing links on a new commit, then a fake-provider preview and screenshots. No deployment without your approval.
 - Ahmed's answer: ____
+
+## Watcher batch 824-847 and a live Meta campaign (Mouza, 5 Dec 2026): one check needed
+- What happened: 9 stale-review alerts. Five are wrappers of wrappers (828, 830, 834, 845, 847), part of the loop in decision #368. Real source tasks 824 and 829/833 (LiteLLM cost guardrails, dex), 824 (Claim Check R2, vito) and 844 (DeerFlow Director, max) are still in review. I did not send them to Majid: their records are not readable from my side, and a new review would just create another wrapper.
+- Live ProAds today: 0 orders, 0 money, spend not reported (Meta spend is not in ProAds). ProAds is frozen per decision #23, but Meta campaign "ProAds UAE - CompleteRegistration - Free Audit" shows ACTIVE. Please check it in Meta Ads Manager. I have not paused or changed it; that waits for your decision.
+- Fastest unblock for the loop: paste the Claude Code prompt in the item above on the server (wrapper fix). Until then, no new wrapper reviews.
+- Ahmed's answer: ____
