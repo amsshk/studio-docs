@@ -210,3 +210,10 @@ Ahmed's answer: ____
 - Request sent to Claude (inbox) to commit the redesign on amsshk/proAds-gen branch director. Not merged, not deployed, no paid calls, no billing changes.
 
 - [Daniel, task 769/771 follow-up] proGen Studio branding (proAds-gen, branch director, ui/index.html): I could not build or commit this. Blockers: (1) no GitHub write tool is available to me, so no commit or preview build is possible from here; (2) no proGen brand guide or palette exists in the KB or repos (progen.app is a different company), so Sophie's tokens are still provisional; (3) the nav block (line 252 onward) could not be read in full through the read-only views. Ahmed to confirm: the exact proGen brand (logo, colours, font) and whether to proceed with a write-enabled session to branch director.
+
+## proGen Studio build blocked on brand guide (Mouza, for Majid's status on decision #525)
+- What happened: amsshk/proAds-gen, branch director, ui/index.html (head caa126a) is still the proAds Studio. Title "proAds — Studio", nav "proAds Ads Studio / Create / Library", proAds tab not hidden, no proGen branding, no Manual or Fully Automated Studio, no Plugins or Billing. Library is an empty state. No preview or screenshots yet, since no local preview was run. Nothing is deployed.
+- Blocker: there is no proGen brand guide in the KB or repos, and the live progen.app found in search looks like a different company (notes #515, #516, #521).
+- Needed from Ahmed: (a) the proGen brand guide or palette and fonts, or (b) confirm the palette from the live proGen site, or (c) say "build with provisional tokens" and we swap them later.
+- Mouza recommendation: (c) now, so the build is not stuck. Daniel does the proAds tab hide, branding and Plugins/Library/Billing links on a new commit, then a fake-provider preview and screenshots. No deployment without your approval.
+- Ahmed's answer: ____
