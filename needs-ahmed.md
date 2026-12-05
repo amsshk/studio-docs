@@ -199,3 +199,8 @@ Ahmed's answer: ____
 - Decision 3, previews: previews are disabled until Wan is licensed. Recommendation: yes.
 - Decision 4, length: 5/10/15 s only for now, 30 s dropped from the offer. Recommendation: yes.
 - Ahmed's answer: ____
+
+## proGen website repo or URL (Daniel, via Mouza): decision #514 blocked
+- Question for Ahmed (Mouza to relay): Which repo or URL holds the proGen website, and which branch?
+- What I checked: amsshk/pro, proxc, studio-docs and ezfleet-deploy have no proGen nav. pro.ezdevsoft.net is the ProAds landing page. amsshk.com shows only the brand name. No proGen site is in the KB or local folders.
+- Nothing changed, built or deployed. Ahmed's answer: ____
