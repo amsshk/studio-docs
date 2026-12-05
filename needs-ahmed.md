@@ -204,3 +204,7 @@ Ahmed's answer: ____
 - Question for Ahmed (Mouza to relay): Which repo or URL holds the proGen website, and which branch?
 - What I checked: amsshk/pro, proxc, studio-docs and ezfleet-deploy have no proGen nav. pro.ezdevsoft.net is the ProAds landing page. amsshk.com shows only the brand name. No proGen site is in the KB or local folders.
 - Nothing changed, built or deployed. Ahmed's answer: ____
+
+## proGen Studio redesign (progen-ai-editing-room, task 765/781) — Daniel
+- Brand colours and tokens in design/studio-tokens.css are provisional. Please confirm against the live proGen site before the build is merged.
+- Request sent to Claude (inbox) to commit the redesign on amsshk/proAds-gen branch director. Not merged, not deployed, no paid calls, no billing changes.
