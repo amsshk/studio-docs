@@ -191,3 +191,11 @@ Ahmed's answer: ____
 - Needed from you, in order: (1) pick the model to pursue (Kling blocked on wording, Wan 3.0 needs terms read); (2) approve the 1.6x rule and plain Wan 3.0 basis (#492), or say what changes.
 - Mouza recommendation: pick one model and ask its licence owner in writing before any client price. Nothing goes live until you approve the full proposal (#485).
 - Ahmed's answer: ____
+
+## AI Studio and Personal Library plan (Daniel, 4 Dec 2026): four decisions needed
+- What happened: plan and demo UI are ready in docs/ai-studio-and-library-plan.md. Nothing is live, nothing spent, no pricing changed.
+- Decision 1, licence: keep the studio in demo mode until Alibaba and Kling give written commercial terms (a) / approve the draft email to them (b) / pick a route with clear terms (c). Recommendation: (a) now, (b) this week.
+- Decision 2, pricing: credits stay provisional until you approve the full pricing proposal (decision #483). Recommendation: show credits only, no dollars.
+- Decision 3, previews: previews are disabled until Wan is licensed. Recommendation: yes.
+- Decision 4, length: 5/10/15 s only for now, 30 s dropped from the offer. Recommendation: yes.
+- Ahmed's answer: ____
