@@ -271,3 +271,9 @@ docker compose -p progen-robotron-test logs --tail=80 worker 2>&1 | sed -E 's/(k
 
 - Next step once you paste the output: Mouza or I make the one fix it points to (for example, the account or ACL), then start 922, then 923, then 925, with Kling still held.
 - Ahmed's answer: ____
+
+## Restricted shell for Mouza: setup plan (Daniel), awaiting your approval
+- Non-root account amsshk-agent, no sudo, no docker, locked password. Read /opt/amsshk, read/write /opt/progen-test only. Allowlisted status commands only. Logs off until sanitisation exists.
+- Excluded: /opt/capi, proAds, Bynawi, databases, encrypted backup bucket.
+- NOTHING IS ENABLED. Run order: (1) read-only diagnostics, (2) create account, (3) ACLs, (4) command gate and sshd block, (5) verify. Each block is sent to you on its own for approval.
+- Check first: confirm there are no .env or secret files in /opt/amsshk.
