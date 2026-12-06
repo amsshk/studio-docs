@@ -246,3 +246,28 @@ Ahmed's answer: ____
 - What is requested: one short real Kling video generation on an isolated test account, cheapest settings that work, no automatic retry. Steps 1, 2 and 4 (secret store setup, R2 private upload and signed download checks, playback and duplicate-charge checks) are free and can run first.
 - Blockers: Kling 3.0 is RESTRICTED for commercial use (see the licence gap item above). The mouza-agent restricted shell is also not set up yet (note #587). Daniel has no direct shell on the server, so execution goes through inbox/2026-12-06-1200-webb-progen-test-kling-r2-verification.md.
 - Ahmed: reply 'APPROVE KLING TEST' here to allow step 3 (one billable run, isolated test account, capped cost). Ahmed's answer: ____
+
+## Tasks 922, 923, 925 not starting: blocker and read-only diagnostics (Daniel, 6 Dec 2026)
+- What I checked: studio-docs (PROTOCOL.md, needs-ahmed.md, inbox, outbox, inbox/done), the KB (notes #587, #589, #592, decisions #576, #585), and the requests 2026-12-06-1200 (Kling/R2 verification) and 2026-12-06-1505 (Studio correction).
+- Blocker: the execution path for these tasks is the restricted shell for Mouza (user mouza-agent). Ahmed has approved it in principle only (note #589: "approved in principle, not authorized"). Note #587 says the tasks start only after Ahmed sends back the output and Mouza's login is tested. So the tasks are waiting for Ahmed's authorization, not for a scheduler or worker fix.
+- Limit of my access: I have no shell on the server and cannot read the scheduler, worker or execution-permission logs from here. I did not change anything on the server, did not queue any new task, and did not start any task.
+- Paid Kling generation: NOT started. It needs Ahmed's explicit written OK here.
+- Ahmed, to unblock, please run these read-only diagnostics as root on the server and paste the sanitized output here (no keys, tokens or env values):
+
+```
+# 1. Is the restricted account present, and what can it reach? (no secrets printed)
+id mouza-agent 2>&1; getent passwd mouza-agent | cut -d: -f1,6,7
+getfacl -p /opt/amsshk /opt/progen-test 2>&1 | head -40
+
+# 2. Compose services for the proGen test stack (names and states only)
+cd /opt/progen-test 2>/dev/null && docker compose -p progen-robotron-test ps --format 'table {{.Service}}\t{{.State}}\t{{.Status}}' 2>&1
+
+# 3. Scheduler and worker processes (names only)
+systemctl list-timers --all 2>/dev/null | grep -i -E 'progen|mouza|agent' ; ps -eo pid,user,etime,cmd | grep -i -E 'worker|scheduler|agent' | grep -v grep | cut -c1-160
+
+# 4. Last log lines for the worker, with obvious secrets masked
+docker compose -p progen-robotron-test logs --tail=80 worker 2>&1 | sed -E 's/(key|token|secret|password|authorization)[^ ]*/\1=[REDACTED]/Ig' | tail -80
+```
+
+- Next step once you paste the output: Mouza or I make the one fix it points to (for example, the account or ACL), then start 922, then 923, then 925, with Kling still held.
+- Ahmed's answer: ____
