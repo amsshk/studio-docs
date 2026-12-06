@@ -234,3 +234,10 @@ Ahmed's answer: ____
 - Approve building progen-preview on BeatDesign (Apache-2.0), with DeerFlow limited to Director planning and QA, and the standalone DeerFlow tasks paused (not deleted).
 - Approve the deploy of the progen-preview path only, after mocked tests pass. Not touching proAds or Bynawi.
 - Needed: an agent with git and shell access to run the build, since Daniel's tools are read-only for GitHub. Request: inbox/2026-12-06-0900-daniel-progen-supercomputer-beatdesign-build.md
+
+## Decision needed: Emma's provider list (task 857)
+- Status: HOLD. Shamma approved it internally (#553), but there is no record of your own OK. Enabling providers for paying clients is your decision.
+- Gate: #551 (Saeed) says NO-GO for customer use for every provider. Licence, SLA and output quality are not verified.
+- Nothing enabled, no live pricing, nothing bought or published.
+- Answer needed: approve or reject the provider list. Until you answer, nobody acts on it.
+- Fix in progress: Emma is adding a "No provider enabled, no live pricing" line and attaching the list with its #551 status.
