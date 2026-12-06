@@ -284,3 +284,16 @@ docker compose -p progen-robotron-test logs --tail=80 worker 2>&1 | sed -E 's/(k
 - Until then: only read-only work and a design plan (inbox/2026-12-06-1600-webb-progen-temporal-editing-plan.md). No code, no paid calls, no Stripe, no deploy, no changes to proAds or Bynawi.
 - Also open: confirm whether the blocker 1 and 2 Kling tests in the README were paid. Kling providers.py still uses the legacy shape.
 - Ahmed's answer: ____
+
+## Daniel: progen-ai-editing-room routing tests (Saeed, #832 follow-up): NOT RUN, blocked
+
+- Blocker: Daniel has no tool that runs Python or shell commands, so the test run and the README paste cannot be done here. Per preference #586, no new Daniel task is queued.
+- Needed: someone with shell access on an isolated venv or throwaway container (not production, fake providers only, no secrets, no commit/merge/deploy, do not touch proAds, Bynawi or /opt/capi) runs from the project root:
+
+```
+python -m unittest discover -s tests -v 2>&1 | tee routing-test-output.txt
+```
+
+- Expected: 16 tests (13 original + 3 in tests/test_routing.py). Result is not yet known.
+- After the run: paste the unedited output into the "Actual output" section of routing/README.md (replace the placeholder). If any test fails, do not change counts or assertions; send the failing test name and traceback to Saeed.
+- Sanitise the output before sharing (no keys, tokens or passwords).
