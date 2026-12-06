@@ -241,3 +241,8 @@ Ahmed's answer: ____
 - Nothing enabled, no live pricing, nothing bought or published.
 - Answer needed: approve or reject the provider list. Until you answer, nobody acts on it.
 - Fix in progress: Emma is adding a "No provider enabled, no live pricing" line and attaching the list with its #551 status.
+
+## Paid Kling test on /opt/progen-test (Daniel, 6 Dec 2026): approval needed before spend
+- What is requested: one short real Kling video generation on an isolated test account, cheapest settings that work, no automatic retry. Steps 1, 2 and 4 (secret store setup, R2 private upload and signed download checks, playback and duplicate-charge checks) are free and can run first.
+- Blockers: Kling 3.0 is RESTRICTED for commercial use (see the licence gap item above). The mouza-agent restricted shell is also not set up yet (note #587). Daniel has no direct shell on the server, so execution goes through inbox/2026-12-06-1200-webb-progen-test-kling-r2-verification.md.
+- Ahmed: reply 'APPROVE KLING TEST' here to allow step 3 (one billable run, isolated test account, capped cost). Ahmed's answer: ____
