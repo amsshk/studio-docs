@@ -229,3 +229,8 @@ Ahmed's answer: ____
 - Needed from Ahmed: the exact repo URL for BeatDesign (or the proFlow design file), and confirm read access for the office GitHub account.
 - Mouza recommendation: send the URL, and Khalaf starts the build the same day. Nothing is built until you reply.
 - Ahmed's answer: ____
+
+## proGen Supercomputer on BeatDesign (Daniel, 2026-12-06)
+- Approve building progen-preview on BeatDesign (Apache-2.0), with DeerFlow limited to Director planning and QA, and the standalone DeerFlow tasks paused (not deleted).
+- Approve the deploy of the progen-preview path only, after mocked tests pass. Not touching proAds or Bynawi.
+- Needed: an agent with git and shell access to run the build, since Daniel's tools are read-only for GitHub. Request: inbox/2026-12-06-0900-daniel-progen-supercomputer-beatdesign-build.md
