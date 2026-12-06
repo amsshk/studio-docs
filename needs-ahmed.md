@@ -277,3 +277,10 @@ docker compose -p progen-robotron-test logs --tail=80 worker 2>&1 | sed -E 's/(k
 - Excluded: /opt/capi, proAds, Bynawi, databases, encrypted backup bucket.
 - NOTHING IS ENABLED. Run order: (1) read-only diagnostics, (2) create account, (3) ACLs, (4) command gate and sshd block, (5) verify. Each block is sent to you on its own for approval.
 - Check first: confirm there are no .env or secret files in /opt/amsshk.
+
+## proGen Temporal editing workflows: progen-preview branch missing (Daniel, 6 Dec 2026): decision needed
+- Status: NOT BUILT. The progen-preview branch does not exist (404 on amsshk/proAds-gen). Daniel has no write access to GitHub, so nothing can be committed.
+- Needed: Khalaf or Ahmed creates progen-preview from the default branch and grants write access, or confirms another branch name.
+- Until then: only read-only work and a design plan (inbox/2026-12-06-1600-webb-progen-temporal-editing-plan.md). No code, no paid calls, no Stripe, no deploy, no changes to proAds or Bynawi.
+- Also open: confirm whether the blocker 1 and 2 Kling tests in the README were paid. Kling providers.py still uses the legacy shape.
+- Ahmed's answer: ____
