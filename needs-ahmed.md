@@ -392,3 +392,11 @@ Keys: the Temporal keys pasted in chat were not read, stored or used. They are n
 - Blocker 1: Daniel has no git write or shell access. Needs an executor (Daniel or Claude) with push rights and shell for node ui/tests.js and the private preview host.
 - Blocker 2: owner conflict. Decision #699 says Claude is the sole implementer; the 1400 brief assigns Daniel. Ahmed to confirm, and Claude to answer inbox 1730 and 1900 if Claude builds.
 - No production deploy, merge, paid generation or provider calls. proAds, /opt/capi, Dot's backend and R2 untouched.
+
+## proGen Studio build: exact access needed (Daniel, 7 Dec 2026): decision needed
+- What happened: no agent in the office can build and verify proGen Studio yet. Checked read-only: amsshk/proAds-gen default branch has only ui/index.html (no ui/tests.js). feature/progen-studio-ui returns 404 and is not in the branch list. Claude has not answered inbox 1730 or 1900.
+- Access Ahmed must grant, to unblock this:
+  1. A GitHub token or deploy key with write access to amsshk/proAds-gen (push to feature/progen-studio-ui or feature/progen-studio-full only; no push to main or director), given to the agent that builds.
+  2. A shell on a machine that can run `node ui/tests.js` and host a private preview (not production, not /opt/capi, not proAds).
+  3. Ahmed's ruling on the builder: Claude (decision #699) or Daniel (the 1400 brief). Majid has been asked to rule in writing.
+- Ahmed's answer: ____
