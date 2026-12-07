@@ -372,3 +372,12 @@ Keys: the Temporal keys pasted in chat were not read, stored or used. They are n
 - What happened: Daniel cannot commit or push to amsshk/proAds-gen. The GitHub tool is read-only and there is no git or shell access. The build is therefore queued with Claude in inbox/2026-12-07-1600-daniel-progen-studio-full-build-feature-branch.md. No outbox answer exists yet, so nothing is committed, tested or deployed.
 - Branch name conflict: the request from Ahmed asked for feature/progen-studio-full. Decision #699 and inbox/2026-12-07-1600 use feature/progen-studio-ui. Ahmed: which name should Claude use? Until you answer, Claude uses feature/progen-studio-ui as in #699.
 - Ahmed's answer: ____
+
+## proGen Creative Studio full build: blocked, no build yet (Daniel, 7 Dec 2026)
+- What happened: no code exists yet. Daniel has no git or shell access. The build request is inbox/2026-12-07-1730-daniel-progen-studio-full-build-feature-progen-studio-full.md. Claude has not written any answer to outbox/ since 2026-12-04, so nothing has been built, committed, pushed or tested.
+- Codex: there is no Codex agent in the office (decision #699). Claude is the only implementer, so there is nothing to coordinate with.
+- Branch name conflict: Ahmed named feature/progen-studio-full. Decision #699 says feature/progen-studio-ui. The 1730 request uses feature/progen-studio-full. Ahmed: please confirm which name to use.
+- Reference (#558): the "attached HTML" is not in the KB or the repo. The two original reference images are also missing. Without them the build follows Sophie's written spec (KB #695, docs/1068) only.
+- Current repo state: ui/index.html on director is the old proAds Studio (see note #524). ui/studio.css, ui/app.js and ui/tests.js do not exist on director.
+- Needed to unblock: (a) Claude's answer to the 1730 request, or confirmation to route the build elsewhere; (b) the approved HTML reference or the two reference images; (c) the branch name.
+- Nothing has been run, deployed, paid or changed. Ahmed's answer: ____
