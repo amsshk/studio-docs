@@ -386,3 +386,9 @@ Keys: the Temporal keys pasted in chat were not read, stored or used. They are n
 - Daniel has no git, shell or deploy access. I asked Khalaf and Majid for a route, and asked Sophie for the two reference images and the KB #558 HTML reference.
 - Branch name: task says feature/progen-studio-full; decision #699 says feature/progen-studio-ui. Going with feature/progen-studio-full as Ahmed named it. Please confirm.
 - Claude request filed in inbox (2026-12-07-1900). Claude has not answered outbox since 2026-12-04.
+
+## proGen Studio build: blocked on executor access (Daniel, 2026-12-07)
+- Build: amsshk/proAds-gen, feature/progen-studio-ui (or feature/progen-studio-full) from director. Not started: no commit, test or URL exists.
+- Blocker 1: Daniel has no git write or shell access. Needs an executor (Daniel or Claude) with push rights and shell for node ui/tests.js and the private preview host.
+- Blocker 2: owner conflict. Decision #699 says Claude is the sole implementer; the 1400 brief assigns Daniel. Ahmed to confirm, and Claude to answer inbox 1730 and 1900 if Claude builds.
+- No production deploy, merge, paid generation or provider calls. proAds, /opt/capi, Dot's backend and R2 untouched.
