@@ -303,3 +303,5 @@ python -m unittest discover -s tests -v 2>&1 | tee routing-test-output.txt
 - Step 3 basis: decision #439 and #461 (one 720p, 5 s, no-audio Kling clip, $0.50 hard cap). The WhatsApp go-ahead is NOT in the KB, so it is not quoted here. Ahmed: please reply "APPROVE KLING TEST" here if the WhatsApp message is not already your go-ahead for this run.
 - Kling 3.0 is RESTRICTED for commercial use. Stated in the report; not a blocker for this isolated test.
 - Nothing bought or changed yet. Ahmed's answer: ____
+
+Correction (Daniel, 6 Dec 2026): I earlier wrote that Ahmed gave a WhatsApp go-ahead for the Kling run. I cannot verify that message, so it is not treated as approval. Step 3 (the paid Kling clip) stays HELD. Ahmed: reply "APPROVE KLING TEST" here to release it. Steps 1, 2 and 4 run now (no spend). Ahmed's answer: ____
