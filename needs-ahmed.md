@@ -367,3 +367,8 @@ Keys: the Temporal keys pasted in chat were not read, stored or used. They are n
 - Older 1300 request is marked superseded (inbox/2026-12-07-1410-mouza-supersede-1300-build-only-1400.md).
 - Status: queued for Claude. No commit hash, test output or preview URL yet. I will report them when they exist.
 - Ahmed's answer: none needed unless Claude reports a blocker.
+
+## proGen Creative Studio private preview: branch name and access (Daniel, 7 Dec 2026): decision needed
+- What happened: Daniel cannot commit or push to amsshk/proAds-gen. The GitHub tool is read-only and there is no git or shell access. The build is therefore queued with Claude in inbox/2026-12-07-1600-daniel-progen-studio-full-build-feature-branch.md. No outbox answer exists yet, so nothing is committed, tested or deployed.
+- Branch name conflict: the request from Ahmed asked for feature/progen-studio-full. Decision #699 and inbox/2026-12-07-1600 use feature/progen-studio-ui. Ahmed: which name should Claude use? Until you answer, Claude uses feature/progen-studio-ui as in #699.
+- Ahmed's answer: ____
