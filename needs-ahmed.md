@@ -344,3 +344,7 @@ Keys: the Temporal keys pasted in chat were not read, stored or used. They are n
 - Needed from Ahmed: the repo name or server path that serves amsshk.com (for example the HQ site folder on the server). Once you give it, Daniel adds the entry and reports the commit id.
 - Temporal namespace and keys are still needed from you, entered only at amsshk.com/keys (never in chat). Any keys already pasted in chat must be rotated (#651).
 - Ahmed's answer: ____
+
+## Stuck keep-movin generation (from Mouza, review of Daniel task 1000)
+- Need: the stuck keep-movin job id, so Daniel can trace it. Reply here or tell Mouza.
+- Nothing has been cancelled, re-run or spent.
