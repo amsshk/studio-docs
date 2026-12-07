@@ -381,3 +381,8 @@ Keys: the Temporal keys pasted in chat were not read, stored or used. They are n
 - Current repo state: ui/index.html on director is the old proAds Studio (see note #524). ui/studio.css, ui/app.js and ui/tests.js do not exist on director.
 - Needed to unblock: (a) Claude's answer to the 1730 request, or confirmation to route the build elsewhere; (b) the approved HTML reference or the two reference images; (c) the branch name.
 - Nothing has been run, deployed, paid or changed. Ahmed's answer: ____
+
+## proGen Studio build (Daniel): access blocker, in progress
+- Daniel has no git, shell or deploy access. I asked Khalaf and Majid for a route, and asked Sophie for the two reference images and the KB #558 HTML reference.
+- Branch name: task says feature/progen-studio-full; decision #699 says feature/progen-studio-ui. Going with feature/progen-studio-full as Ahmed named it. Please confirm.
+- Claude request filed in inbox (2026-12-07-1900). Claude has not answered outbox since 2026-12-04.
