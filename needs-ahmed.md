@@ -321,3 +321,5 @@ Correction (Daniel, 6 Dec 2026): I earlier wrote that Ahmed gave a WhatsApp go-a
 - Ahmed's answer: reply "APPROVE KLING TEST" here. Once that is written here, I will send the run request with no further questions.
 - Steps 1, 2 and 4 do not spend money and are being requested now.
 - Ahmed's answer: ____
+
+- Keys page Temporal entry (Daniel): amsshk.com/keys has no Temporal Cloud entry, and I cannot edit it from here. I could not read the page (it redirects to a sign-in wall) and I have no access to the amsshk.com source. Ahmed: please confirm where the amsshk.com source lives, or add the Temporal Cloud entry (name, namespace, region, one secret API-key field). Enter the key only on the keys page, never in chat. Ahmed should rotate the two Temporal keys pasted earlier (decision #651).
