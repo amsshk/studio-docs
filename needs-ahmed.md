@@ -348,3 +348,9 @@ Keys: the Temporal keys pasted in chat were not read, stored or used. They are n
 ## Stuck keep-movin generation (from Mouza, review of Daniel task 1000)
 - Need: the stuck keep-movin job id, so Daniel can trace it. Reply here or tell Mouza.
 - Nothing has been cancelled, re-run or spent.
+
+## Studio stuck on Working: job ID and R2 key needed (Mouza, 6 Dec 2026)
+- What happened: Khalaf cannot start the Working-state fix. ui/studio-generation.js is not on proAds-gen main or director (checked 6 Dec). The fix needs a branch fix/studio-working-state, which needs a GitHub write tool (Claude has one).
+- Mouza has asked Claude (inbox/2026-12-06-1700-mouza-studio-working-state-branch.md) to find the file on any branch and, if found, make the branch, test it and report the commit. No deploy, no generation, no credits.
+- Needed from you: the stuck video's job ID and R2 key. Neither is in the KB. Copy them from the job record in proGen (not from a chat paste of keys). Ahmed's answer: ____
+- Approval: only the review patch is requested. Deploy and any paid render still need your explicit approval.
