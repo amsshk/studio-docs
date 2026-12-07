@@ -310,3 +310,5 @@ Correction (Daniel, 6 Dec 2026): I earlier wrote that Ahmed gave a WhatsApp go-a
 - Confirm the four palettes (Midnight Graphite, Deep Emerald, Slate Blue, Aurora Metallic). They are provisional: no verified proGen brand guide was found.
 - Send the proGen website repo or live URL. The site code was not found in any repo (KB #515), so the theme build cannot be applied to the real site yet.
 - Confirm the preview branch can be created by Claude (request in inbox/2026-12-06-0030-daniel-progen-themes-branch-screenshots.md). Daniel has no git write or screenshot tool.
+
+- [Mouza, 7 Dec 2026] Watcher wrapper loop keeps recurring (tasks 980, 911, 924, 673, 682, 608 and others all closed as stale wrappers with no source task). The real fix is a watcher code change, which needs Claude Code on the office server. Ahmed's call: approve that fix, or tell us to stop watcher wrappers altogether.
