@@ -312,3 +312,5 @@ Correction (Daniel, 6 Dec 2026): I earlier wrote that Ahmed gave a WhatsApp go-a
 - Confirm the preview branch can be created by Claude (request in inbox/2026-12-06-0030-daniel-progen-themes-branch-screenshots.md). Daniel has no git write or screenshot tool.
 
 - [Mouza, 7 Dec 2026] Watcher wrapper loop keeps recurring (tasks 980, 911, 924, 673, 682, 608 and others all closed as stale wrappers with no source task). The real fix is a watcher code change, which needs Claude Code on the office server. Ahmed's call: approve that fix, or tell us to stop watcher wrappers altogether.
+
+- proMemory Account > Personalization UI (Daniel, proads-gen): BLOCKED. No git, shell, Postgres or deploy tool available to Daniel, so no commit, test run, deploy or live check. The promemory/ backend folder is not in proads-gen yet (Khalaf). Draft ui_routes.py and isolation tests are ready in Daniel's reply. Ahmed or a tool with a shell needs to run tests, commit and deploy once Khalaf's backend lands.
