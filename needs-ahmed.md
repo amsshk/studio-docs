@@ -360,3 +360,10 @@ Keys: the Temporal keys pasted in chat were not read, stored or used. They are n
 - Not approved and NOT done: production deploy, merge, paid generation, provider calls. Dot's backend, R2 and real generation are untouched. proAds and /opt/capi are untouched.
 - Note: no agent named Codex exists in this office (checked list_agents), so duplicate-work coordination is handled through this single branch and single request file.
 - Ahmed's answer: none needed unless Claude reports a blocker.
+
+## proGen Studio private preview: status update (Mouza, 7 Dec 2026): FYI, no decision needed
+- Scope: full Studio on branch feature/progen-studio-ui from director in amsshk/proAds-gen. Private preview only. No merge, no deploy, no paid generation, no provider calls.
+- Repo: proAds-gen is the Studio repo, not progen-website-themes. Claude is the only implementer. There is no Codex agent in the office.
+- Older 1300 request is marked superseded (inbox/2026-12-07-1410-mouza-supersede-1300-build-only-1400.md).
+- Status: queued for Claude. No commit hash, test output or preview URL yet. I will report them when they exist.
+- Ahmed's answer: none needed unless Claude reports a blocker.
