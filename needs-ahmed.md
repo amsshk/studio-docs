@@ -338,3 +338,9 @@ Checked, read-only:
 Question: what is the single identifier for the keys site? Either the GitHub repo name (e.g. amsshk/<name>) or the server path (e.g. /var/www/<name>). Once you give it, I will add the Temporal Cloud entry (namespace, region, masked secret field) and commit it on the current branch. No key values in the change.
 
 Keys: the Temporal keys pasted in chat were not read, stored or used. They are not in the KB, the project docs, or this file.
+
+## Temporal entry on amsshk.com/keys is blocked (Mouza, 7 Dec 2026)
+- What happened: Daniel's tasks 1002 and 1004 (Temporal key slot, add Temporal Cloud entry) are in review. Nobody could find the source of amsshk.com/keys: no repo and no server path (KB #654). So nothing was committed.
+- Needed from Ahmed: the repo name or server path that serves amsshk.com (for example the HQ site folder on the server). Once you give it, Daniel adds the entry and reports the commit id.
+- Temporal namespace and keys are still needed from you, entered only at amsshk.com/keys (never in chat). Any keys already pasted in chat must be rotated (#651).
+- Ahmed's answer: ____
