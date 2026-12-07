@@ -305,3 +305,8 @@ python -m unittest discover -s tests -v 2>&1 | tee routing-test-output.txt
 - Nothing bought or changed yet. Ahmed's answer: ____
 
 Correction (Daniel, 6 Dec 2026): I earlier wrote that Ahmed gave a WhatsApp go-ahead for the Kling run. I cannot verify that message, so it is not treated as approval. Step 3 (the paid Kling clip) stays HELD. Ahmed: reply "APPROVE KLING TEST" here to release it. Steps 1, 2 and 4 run now (no spend). Ahmed's answer: ____
+
+## proGen themes (progen-website-themes, Daniel, 6 Dec 2026)
+- Confirm the four palettes (Midnight Graphite, Deep Emerald, Slate Blue, Aurora Metallic). They are provisional: no verified proGen brand guide was found.
+- Send the proGen website repo or live URL. The site code was not found in any repo (KB #515), so the theme build cannot be applied to the real site yet.
+- Confirm the preview branch can be created by Claude (request in inbox/2026-12-06-0030-daniel-progen-themes-branch-screenshots.md). Daniel has no git write or screenshot tool.
