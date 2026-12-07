@@ -297,3 +297,9 @@ python -m unittest discover -s tests -v 2>&1 | tee routing-test-output.txt
 - Expected: 16 tests (13 original + 3 in tests/test_routing.py). Result is not yet known.
 - After the run: paste the unedited output into the "Actual output" section of routing/README.md (replace the placeholder). If any test fails, do not change counts or assertions; send the failing test name and traceback to Saeed.
 - Sanitise the output before sharing (no keys, tokens or passwords).
+
+## proGen test run: Kling and R2 verification (Daniel, 6 Dec 2026): FYI and confirmation
+- Request sent: inbox/2026-12-06-1230-webb-progen-test-kling-r2-verification-v2.md. It runs steps 1, 2 and 4 now (credentials check, private R2 uploads and signed downloads on both buckets, duplicate protection) and step 3 once.
+- Step 3 basis: decision #439 and #461 (one 720p, 5 s, no-audio Kling clip, $0.50 hard cap). The WhatsApp go-ahead is NOT in the KB, so it is not quoted here. Ahmed: please reply "APPROVE KLING TEST" here if the WhatsApp message is not already your go-ahead for this run.
+- Kling 3.0 is RESTRICTED for commercial use. Stated in the report; not a blocker for this isolated test.
+- Nothing bought or changed yet. Ahmed's answer: ____
