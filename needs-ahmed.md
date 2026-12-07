@@ -354,3 +354,9 @@ Keys: the Temporal keys pasted in chat were not read, stored or used. They are n
 - Mouza has asked Claude (inbox/2026-12-06-1700-mouza-studio-working-state-branch.md) to find the file on any branch and, if found, make the branch, test it and report the commit. No deploy, no generation, no credits.
 - Needed from you: the stuck video's job ID and R2 key. Neither is in the KB. Copy them from the job record in proGen (not from a chat paste of keys). Ahmed's answer: ____
 - Approval: only the review patch is requested. Deploy and any paid render still need your explicit approval.
+
+## proGen Studio full build, private preview (Mouza, 7 Dec 2026): FYI, no decision needed yet
+- Claude is building the full Studio on feature/progen-studio-ui (from director): workspace and gallery first, then the timeline stub, then the frameless floating preview. Request: inbox/2026-12-07-1400-mouza-progen-studio-full-build-private-preview.md.
+- Not approved and NOT done: production deploy, merge, paid generation, provider calls. Dot's backend, R2 and real generation are untouched. proAds and /opt/capi are untouched.
+- Note: no agent named Codex exists in this office (checked list_agents), so duplicate-work coordination is handled through this single branch and single request file.
+- Ahmed's answer: none needed unless Claude reports a blocker.
