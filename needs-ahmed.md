@@ -323,3 +323,18 @@ Correction (Daniel, 6 Dec 2026): I earlier wrote that Ahmed gave a WhatsApp go-a
 - Ahmed's answer: ____
 
 - Keys page Temporal entry (Daniel): amsshk.com/keys has no Temporal Cloud entry, and I cannot edit it from here. I could not read the page (it redirects to a sign-in wall) and I have no access to the amsshk.com source. Ahmed: please confirm where the amsshk.com source lives, or add the Temporal Cloud entry (name, namespace, region, one secret API-key field). Enter the key only on the keys page, never in chat. Ahmed should rotate the two Temporal keys pasted earlier (decision #651).
+
+## Question: source of amsshk.com/keys (from Daniel, task 1007)
+
+I still cannot find the source for amsshk.com/keys, so the Temporal Cloud entry is not prepared or committed. Nothing was deployed.
+
+Checked, read-only:
+- GitHub repo list (15 repos): no repo serves amsshk.com or its keys page.
+- github_read on amsshk/amsshk and amsshk/office: not found.
+- amsshk.com: returns only the brand name. /keys and /hq redirect to a sign-in wall (/?next=/keys), so the page content cannot be read.
+- Knowledge Base (Temporal, keys, amsshk.com, Office server): no site path or repo recorded.
+- Limit: I have no shell or SSH tool, so I could not list web roots, nginx/Caddy configs or app folders on 62.238.123.113. This is not verified.
+
+Question: what is the single identifier for the keys site? Either the GitHub repo name (e.g. amsshk/<name>) or the server path (e.g. /var/www/<name>). Once you give it, I will add the Temporal Cloud entry (namespace, region, masked secret field) and commit it on the current branch. No key values in the change.
+
+Keys: the Temporal keys pasted in chat were not read, stored or used. They are not in the KB, the project docs, or this file.
