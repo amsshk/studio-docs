@@ -400,3 +400,8 @@ Keys: the Temporal keys pasted in chat were not read, stored or used. They are n
   2. A shell on a machine that can run `node ui/tests.js` and host a private preview (not production, not /opt/capi, not proAds).
   3. Ahmed's ruling on the builder: Claude (decision #699) or Daniel (the 1400 brief). Majid has been asked to rule in writing.
 - Ahmed's answer: ____
+
+## proGen Creative Studio preview mismatch (Mouza, 7 Dec 2026): no shell executor, routed to Claude
+- What happened: the prompt "Perfume bottle turning slowly on black stone" plays red sunglasses in the preview. Daniel has no git/shell access, so task 1105 could not run. feature/progen-studio-ui does not exist on amsshk/proAds-gen, and no commit exists for the earlier build tasks.
+- Action: one consolidated request filed for Claude in inbox/2026-12-07-2130-mouza-progen-studio-ui-preview-fix-and-build.md (preview fix, then the full private preview, tests, commit hashes). No deploy, no merge, no paid generation.
+- Needed from you: approval for the deploy and live verification step (the task asks for it). Not approved yet. Ahmed's answer: ____
