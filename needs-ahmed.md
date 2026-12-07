@@ -314,3 +314,10 @@ Correction (Daniel, 6 Dec 2026): I earlier wrote that Ahmed gave a WhatsApp go-a
 - [Mouza, 7 Dec 2026] Watcher wrapper loop keeps recurring (tasks 980, 911, 924, 673, 682, 608 and others all closed as stale wrappers with no source task). The real fix is a watcher code change, which needs Claude Code on the office server. Ahmed's call: approve that fix, or tell us to stop watcher wrappers altogether.
 
 - proMemory Account > Personalization UI (Daniel, proads-gen): BLOCKED. No git, shell, Postgres or deploy tool available to Daniel, so no commit, test run, deploy or live check. The promemory/ backend folder is not in proads-gen yet (Khalaf). Draft ui_routes.py and isolation tests are ready in Daniel's reply. Ahmed or a tool with a shell needs to run tests, commit and deploy once Khalaf's backend lands.
+
+## Kling test clip, step 3 (Daniel, 6 Dec 2026): approval needed before spend
+- What is ready: one text-to-video Kling clip in /opt/progen-test, 720p, 5 s, audio off, no image input, cheapest model, isolated test account, $0.50 hard cap, run once with no automatic retry.
+- Why I have not run it: the approval in the task is not in the KB or outbox. Decision #455 and note #587 say paid Kling waits for Ahmed's OK, and preference #628 says agents do not spend without his explicit instruction. Kling 3.0 is also flagged RESTRICTED (decision #461 / licence sheet task 386).
+- Ahmed's answer: reply "APPROVE KLING TEST" here. Once that is written here, I will send the run request with no further questions.
+- Steps 1, 2 and 4 do not spend money and are being requested now.
+- Ahmed's answer: ____
