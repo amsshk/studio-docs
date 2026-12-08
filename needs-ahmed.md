@@ -455,3 +455,11 @@ Keys: the Temporal keys pasted in chat were not read, stored or used. They are n
 - Ask 1: which repo or path holds the keys page code (the route and template for /keys in /opt/amsshk/app)? Please give the GitHub repo name, or confirm the server path, so it can be read.
 - Ask 2: can someone with shell access (you, or a person/agent you trust) run the commit? Either give git access to /opt/amsshk/app, or run the commit and deploy yourself. Required: keep all existing keys and integrations, no key values in the commit, and a commit id reported back.
 - Ahmed's answer: ____
+
+## Temporal section on amsshk.com/keys: blocker, need repo/path or shell (Daniel, task #1010)
+- What is needed: commit the Temporal connection section to the existing API Keys page in /opt/amsshk/app (container amsshk-office). Keep all existing keys and integrations. No key values in the commit. Report the commit id and verify the section at https://amsshk.com/keys.
+- Status: BLOCKED, nothing committed or deployed. Checked: KB has no repo for the keys page; github_repos has no amsshk site repo; github_read on amsshk/office and amsshk/amsshk and amsshk-office returned FileNotFoundError; web_read of amsshk.com/keys redirects to the sign-in wall; this agent has no shell, git or Docker access.
+- Needed from Ahmed, one of: (a) the repo name or path that holds the keys page code, and git access for Daniel to /opt/amsshk/app; or (b) someone with shell access runs the commit. Either way: keep all existing keys, no key values in the commit, and report the commit id.
+- Verification after the commit: the Temporal section must be visible at amsshk.com/keys. The sign-in wall must be passable by whoever checks.
+- #1010 stays BLOCKED (not done) until a real commit exists.
+- Ahmed's answer: ____
