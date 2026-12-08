@@ -427,3 +427,13 @@ Keys: the Temporal keys pasted in chat were not read, stored or used. They are n
 ## proGen go-live (from Daniel, task proads-gen)
 - Kling credential appeared in diagnostics output. Please rotate it in the Kling console. Nobody on the team reuses the old one.
 - Going live means real paid generations. The code already defaults to GENERATION_MODE=real (runtime.py), so no repo change is needed. Please confirm before the live deploy environment is switched. Nothing has been run and no spend has happened.
+
+## proGen 'Result has no playable web URL' (task 1028): blocked, access needed (Daniel)
+- Status: NOT fixed, NOT committed. No commit id exists for this work.
+- Done (read-only, no run, no spend, no provider call, no credits): branch list retrieved (api-layer, director, main, progen/codex-studio-review, progen/typed-submit-recovery, progen-direct-build, progen-grok-video, progen-nano-banana, progen-seedance-flash, progen-seedance-video, verify/injection-switch, wan-fake-tests). The error text was not found in the readable parts of api.py and activities.py on main. GitHub code search returned 401.
+- Blockers:
+  1. No git write access from my tools, so I cannot commit to a working branch.
+  2. No read access to the stuck job's record: the job ID, Temporal workflow result, R2 object key and provider response.
+  3. No access to the Studio player source (ui/studio-generation.js is not on main or director).
+- Needed from Ahmed: (a) a write-capable git route for amsshk/proAds-gen (or confirm one of the branches as the working branch), (b) read-only access to the job DB or logs for the stuck job ID, and the R2 key, (c) the Studio player file path on the branch that has it.
+- Nothing was run, charged or deployed. proAds and CAPI were not touched.
