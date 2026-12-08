@@ -417,3 +417,9 @@ Keys: the Temporal keys pasted in chat were not read, stored or used. They are n
 - What happened: I could not edit or commit /opt/amsshk/app. Daniel has no shell, git or container access there, and the keys-page source is not in GitHub or the KB (notes #654, #656).
 - Needed: an executor with restricted access to /opt/amsshk/app (per decision #598 / #585), or the repo name that holds the app. Request filed at inbox/2026-12-08-1200-webb-temporal-keys-section-shell.md.
 - Nothing has been committed, deployed or restarted. Temporal does not show on the page. Ahmed's answer: ____
+
+## Temporal section on amsshk.com/keys: still not committed (Daniel, 8 Dec 2026): access needed
+- What happened: task #1010 (deploy) and #1110 cannot be done from my side. I have no shell, git or container access to /opt/amsshk/app or amsshk-office, and no GitHub repo holds the keys-page app (KB #654). amsshk.com/keys redirects to the sign-in wall, so the live page cannot be checked from here.
+- Nothing has been committed, deployed or restarted. No commit hash exists for this change.
+- Needed from you: (1) an executor with git access to /opt/amsshk/app (or the repo name that holds it), and (2) the keys-page stack (route, template, where keys are stored). Then I will add the section, keep existing keys, mask secrets, commit, verify the page, and report the commit id.
+- Ahmed's answer: ____
