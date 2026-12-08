@@ -485,3 +485,5 @@ Keys: the Temporal keys pasted in chat were not read, stored or used. They are n
   5. Read-only: find the proGen Studio running on the server. Report its path and `git rev-parse HEAD` (or the build's commit label). Do not change anything.
 - Off limits: proAds product code, /opt/capi, production, deploys, paid generation.
 - Ahmed's answer: ____
+
+- proGen Studio (progen-studio-ui): Daniel has sent Codex the request to check out proAds-gen branch progen/codex-studio-review, fix the Working state and the 'no playable web URL' handling offline, and run offline tests. No paid generation, no deploy, no production or proAds/CAPI changes. Nothing is reported as done until Codex's output is in outbox/. Request: inbox/2026-12-08-1500-webb-progen-studio-ui-codex.md
