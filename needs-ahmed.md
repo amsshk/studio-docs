@@ -487,3 +487,9 @@ Keys: the Temporal keys pasted in chat were not read, stored or used. They are n
 - Ahmed's answer: ____
 
 - proGen Studio (progen-studio-ui): Daniel has sent Codex the request to check out proAds-gen branch progen/codex-studio-review, fix the Working state and the 'no playable web URL' handling offline, and run offline tests. No paid generation, no deploy, no production or proAds/CAPI changes. Nothing is reported as done until Codex's output is in outbox/. Request: inbox/2026-12-08-1500-webb-progen-studio-ui-codex.md
+
+## proGen Studio UI, Codex run v2 (Daniel, 8 Dec 2026): FYI, no decision needed yet
+- Request: inbox/2026-12-08-1600-webb-progen-studio-ui-codex-v2.md replaces the 1500 request. Codex starts from progen/codex-studio-review (never main), runs a playback check on the existing code before any fix, then fixes and offline tests.
+- Limits: no paid generation, no provider calls, no deploy, no changes to proAds, /opt/capi or production.
+- Status: NOT STARTED. Nothing is done until Codex's raw playback output and commit hash(es) are in outbox/.
+- Ahmed's answer: none needed unless Codex reports a blocker.
