@@ -437,3 +437,9 @@ Keys: the Temporal keys pasted in chat were not read, stored or used. They are n
   3. No access to the Studio player source (ui/studio-generation.js is not on main or director).
 - Needed from Ahmed: (a) a write-capable git route for amsshk/proAds-gen (or confirm one of the branches as the working branch), (b) read-only access to the job DB or logs for the stuck job ID, and the R2 key, (c) the Studio player file path on the branch that has it.
 - Nothing was run, charged or deployed. proAds and CAPI were not touched.
+
+## Shell access for keys-page work (from Mouza, on Daniel's request)
+- Blocker: nobody on the office team has shell access to /opt/amsshk/app or the amsshk-office container. Khalaf and Majid have no execution tool either, so I did not assign them (they would not be able to run the commands).
+- Needed to unblock: Ahmed's approval of Block 1 of the restricted-access plan (#585, read-only: `ls -la /opt/amsshk/app`, file list, package.json names/versions, grep for "keys", git status), once Daniel and I agree the transport (#598 Unix socket) and account name (#587).
+- Once approved, Daniel gets the file list, route/template/key-storage paths, and git info (no key values, no .env, no container restart, no deploy).
+- Decision for Ahmed: approve Block 1 read-only? (yes / no)
