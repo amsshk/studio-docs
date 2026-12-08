@@ -504,3 +504,10 @@ Keys: the Temporal keys pasted in chat were not read, stored or used. They are n
 - Nine requests dated 8 Dec reviewed; implementation remains blocked. GitHub connector access works, but isolated local git clone fails with DNS resolution error. No production changes, generation, or spend.
 - Needed: a network-capable isolated code executor with the approved repo checkout (and a separate restricted office-app checkout for the Temporal UI). No further approval for already-approved dev work is requested. Do not send keys or passwords here.
 - Repository metadata reports studio-docs is public. Ahmed should review visibility and restrict it if intended to be private before adding sensitive project materials.
+
+## proGen Studio verification blocked: no network-capable executor (Mouza, 8 Dec 2026): decision needed
+- What happened: Claude's 8 Dec answers (outbox 1200, 1500, 1600 v2) could not clone amsshk/proAds-gen ("could not resolve host: github.com") from the Claude sandbox. So the routing fix (/creative#image), the Studio playback check and the Khalaf workspace check are NOT RUN. No commit was made.
+- Reference: progen/codex-studio-review head 18b603d (checked via GitHub API). feature/progen-studio-ui is not on the branch list.
+- Options: (a) approve an isolated executor with GitHub network access for the proAds-gen checkout, then Claude or Daniel runs the offline tests and commits to the requested branch only; (b) Ahmed runs the checkout himself and pastes the commit hash.
+- Mouza recommendation: (a). No deploy, no provider calls, no spend.
+- Ahmed's answer: ____
