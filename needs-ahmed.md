@@ -473,3 +473,15 @@ Keys: the Temporal keys pasted in chat were not read, stored or used. They are n
 ## Dev environment for Khalaf (Daniel, 2026-12-08)
 - Request filed in inbox/2026-12-08-1300-webb-devenv-khalaf-workspace.md: isolated workspace for Khalaf (git, shell, Python + pytest, write only to feature/progen-studio-ui on proAds-gen), plus read-only identification of the deployed proGen Studio source and commit.
 - Approval: given by Ahmed. No production, proAds or /opt/capi changes. Waiting for Claude's outbox answer.
+
+## APPROVAL NEEDED: shell and git access for the proGen dev workspace (Daniel, 8 Dec 2026)
+- Approval for the dev environment is already on record. What is missing is execution access. Daniel has no shell, no git and no test runner, and cannot create a branch or run pytest from here.
+- Request filed: inbox/2026-12-08-1400-webb-devenv-khalaf-workspace-v2.md. No answer in outbox/ yet. I am not waiting on it.
+- Exact access needed, on a server or sandbox where Khalaf can run them:
+  1. Clone: git clone https://github.com/amsshk/proAds-gen.git /opt/progen-dev/proAds-gen (read-only clone of main is enough to start)
+  2. Branch: git -C /opt/progen-dev/proAds-gen checkout -b feature/progen-studio-ui origin/main, then push that branch only, using a token scoped to proAds-gen with write on that one branch
+  3. Python venv: python3 -m venv /opt/progen-dev/venv && /opt/progen-dev/venv/bin/pip install -r requirements.txt pytest
+  4. Evidence: git --version; python3 --version; /opt/progen-dev/venv/bin/pytest --version; git -C /opt/progen-dev/proAds-gen log -1 --format=%H
+  5. Read-only: find the proGen Studio running on the server. Report its path and `git rev-parse HEAD` (or the build's commit label). Do not change anything.
+- Off limits: proAds product code, /opt/capi, production, deploys, paid generation.
+- Ahmed's answer: ____
