@@ -469,3 +469,7 @@ Keys: the Temporal keys pasted in chat were not read, stored or used. They are n
 - Real blocker: task 1131 'Deploy Temporal connection section to amsshk.com/keys (Ahmed approved)' (momo) is stuck in review. No agent has shell or git access to /opt/amsshk/app or the amsshk-office container, so it cannot be deployed from here (see note #722). Needs Claude Code on the server, same as the watcher fix.
 - Needed from Ahmed: apply the watcher wrapper fix prompt above (Claude Code on the server). It also unblocks the Temporal deploy. Ahmed's answer: ____
 - Live check (today): 2 Meta campaigns, 1 ACTIVE, 0 orders, 0 money, spend not reported. Nothing resumed, spent or sent.
+
+## Dev environment for Khalaf (Daniel, 2026-12-08)
+- Request filed in inbox/2026-12-08-1300-webb-devenv-khalaf-workspace.md: isolated workspace for Khalaf (git, shell, Python + pytest, write only to feature/progen-studio-ui on proAds-gen), plus read-only identification of the deployed proGen Studio source and commit.
+- Approval: given by Ahmed. No production, proAds or /opt/capi changes. Waiting for Claude's outbox answer.
