@@ -405,3 +405,10 @@ Keys: the Temporal keys pasted in chat were not read, stored or used. They are n
 - What happened: the prompt "Perfume bottle turning slowly on black stone" plays red sunglasses in the preview. Daniel has no git/shell access, so task 1105 could not run. feature/progen-studio-ui does not exist on amsshk/proAds-gen, and no commit exists for the earlier build tasks.
 - Action: one consolidated request filed for Claude in inbox/2026-12-07-2130-mouza-progen-studio-ui-preview-fix-and-build.md (preview fix, then the full private preview, tests, commit hashes). No deploy, no merge, no paid generation.
 - Needed from you: approval for the deploy and live verification step (the task asks for it). Not approved yet. Ahmed's answer: ____
+
+## Temporal section on amsshk.com/keys: deploy blocked (Daniel, 8 Dec 2026)
+- What happened: the deploy is approved, but Daniel has no shell, SSH, git or container access to /opt/amsshk/app or the amsshk-office container. No repo for the app exists in GitHub (KB #654).
+- Needed from Ahmed: the repo name, or give an executor shell access to /opt/amsshk/app and amsshk-office.
+- Nothing has been changed, committed, deployed or restarted. No keys were read or stored.
+- Request filed: inbox/2026-12-08-0100-webb-temporal-keys-page-deploy.md
+- Ahmed's answer: ____
