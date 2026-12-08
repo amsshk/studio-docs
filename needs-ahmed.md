@@ -412,3 +412,8 @@ Keys: the Temporal keys pasted in chat were not read, stored or used. They are n
 - Nothing has been changed, committed, deployed or restarted. No keys were read or stored.
 - Request filed: inbox/2026-12-08-0100-webb-temporal-keys-page-deploy.md
 - Ahmed's answer: ____
+
+## Temporal section on amsshk.com/keys (Daniel, 8 Dec 2026): blocked, no commit
+- What happened: I could not edit or commit /opt/amsshk/app. Daniel has no shell, git or container access there, and the keys-page source is not in GitHub or the KB (notes #654, #656).
+- Needed: an executor with restricted access to /opt/amsshk/app (per decision #598 / #585), or the repo name that holds the app. Request filed at inbox/2026-12-08-1200-webb-temporal-keys-section-shell.md.
+- Nothing has been committed, deployed or restarted. Temporal does not show on the page. Ahmed's answer: ____
