@@ -443,3 +443,8 @@ Keys: the Temporal keys pasted in chat were not read, stored or used. They are n
 - Needed to unblock: Ahmed's approval of Block 1 of the restricted-access plan (#585, read-only: `ls -la /opt/amsshk/app`, file list, package.json names/versions, grep for "keys", git status), once Daniel and I agree the transport (#598 Unix socket) and account name (#587).
 - Once approved, Daniel gets the file list, route/template/key-storage paths, and git info (no key values, no .env, no container restart, no deploy).
 - Decision for Ahmed: approve Block 1 read-only? (yes / no)
+
+## Temporal section on amsshk.com/keys (Daniel): one question for Ahmed
+- Blocker: no source for the amsshk-office app is in GitHub. I searched the full repo list (15 repos) and tried amsshk/amsshk, amsshk/office, amsshk/amsshk-office and ezfleet-deploy (no Dockerfile). None builds the keys page or the amsshk-office container.
+- Question: which GitHub repo (exact name) holds the code for /opt/amsshk/app, or can you add the amsshk-office repo to the app's repository selection? Once I have it, I will add the Temporal section on a branch, test it, and commit. I will not deploy without your approval.
+- Ahmed's answer: ____
