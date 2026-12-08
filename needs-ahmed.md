@@ -498,3 +498,9 @@ Keys: the Temporal keys pasted in chat were not read, stored or used. They are n
 - Blocker: the proGen Studio route fix (base 18b603d, branch progen/studio-route-fix) needs git, python3 and pytest. Daniel and Khalaf have no shell in the office, so steps 1 to 6 cannot run and no commit hash or test output exists yet.
 - Permission needed: approve a shell executor (Claude via inbox/ request, or an office agent given shell) to work ONLY in an isolated clone of amsshk/proAds-gen at 18b603d on progen/studio-route-fix. No push to main, no proAds, /opt/capi, /opt/amsshk/app or production, no deploy, no paid or provider calls, no restarts.
 - Status: request written to inbox/2026-06-01-1200-webb-progen-studio-route-fix-shell.md. Nothing has been changed or pushed.
+
+
+## 8 Dec — mailbox triage: executor access still needed
+- Nine requests dated 8 Dec reviewed; implementation remains blocked. GitHub connector access works, but isolated local git clone fails with DNS resolution error. No production changes, generation, or spend.
+- Needed: a network-capable isolated code executor with the approved repo checkout (and a separate restricted office-app checkout for the Temporal UI). No further approval for already-approved dev work is requested. Do not send keys or passwords here.
+- Repository metadata reports studio-docs is public. Ahmed should review visibility and restrict it if intended to be private before adding sensitive project materials.
