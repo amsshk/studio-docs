@@ -463,3 +463,9 @@ Keys: the Temporal keys pasted in chat were not read, stored or used. They are n
 - Verification after the commit: the Temporal section must be visible at amsshk.com/keys. The sign-in wall must be passable by whoever checks.
 - #1010 stays BLOCKED (not done) until a real commit exists.
 - Ahmed's answer: ____
+
+## Watcher batch 1009-1140 stale reviews (Mouza, 8 Dec 2026): no new work, one real blocker
+- What happened: 21 NORMAL review_stale events. Most are watcher wrappers of wrappers (1110, 1119, 1122, 1123, 1126, 1127, 1136, 1137, 1138, 1140, 1113, 1061, 1090). Per decision #368 and note #618 we do not review or re-queue them, and create no new wrappers.
+- Real blocker: task 1131 'Deploy Temporal connection section to amsshk.com/keys (Ahmed approved)' (momo) is stuck in review. No agent has shell or git access to /opt/amsshk/app or the amsshk-office container, so it cannot be deployed from here (see note #722). Needs Claude Code on the server, same as the watcher fix.
+- Needed from Ahmed: apply the watcher wrapper fix prompt above (Claude Code on the server). It also unblocks the Temporal deploy. Ahmed's answer: ____
+- Live check (today): 2 Meta campaigns, 1 ACTIVE, 0 orders, 0 money, spend not reported. Nothing resumed, spent or sent.
