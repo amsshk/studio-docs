@@ -423,3 +423,7 @@ Keys: the Temporal keys pasted in chat were not read, stored or used. They are n
 - Nothing has been committed, deployed or restarted. No commit hash exists for this change.
 - Needed from you: (1) an executor with git access to /opt/amsshk/app (or the repo name that holds it), and (2) the keys-page stack (route, template, where keys are stored). Then I will add the section, keep existing keys, mask secrets, commit, verify the page, and report the commit id.
 - Ahmed's answer: ____
+
+## proGen go-live (from Daniel, task proads-gen)
+- Kling credential appeared in diagnostics output. Please rotate it in the Kling console. Nobody on the team reuses the old one.
+- Going live means real paid generations. The code already defaults to GENERATION_MODE=real (runtime.py), so no repo change is needed. Please confirm before the live deploy environment is switched. Nothing has been run and no spend has happened.
