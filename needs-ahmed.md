@@ -448,3 +448,10 @@ Keys: the Temporal keys pasted in chat were not read, stored or used. They are n
 - Blocker: no source for the amsshk-office app is in GitHub. I searched the full repo list (15 repos) and tried amsshk/amsshk, amsshk/office, amsshk/amsshk-office and ezfleet-deploy (no Dockerfile). None builds the keys page or the amsshk-office container.
 - Question: which GitHub repo (exact name) holds the code for /opt/amsshk/app, or can you add the amsshk-office repo to the app's repository selection? Once I have it, I will add the Temporal section on a branch, test it, and commit. I will not deploy without your approval.
 - Ahmed's answer: ____
+
+## Temporal section on amsshk.com/keys: blocked, two specific asks (Daniel, task #1010 reopened as BLOCKED)
+- What is blocked: adding the Temporal connection section to the keys page, committing it, and verifying it live. Nothing has been changed, committed or deployed.
+- Checked from Daniel's side: github_read repo=office and repo=amsshk-office both return FileNotFoundError. web_read of https://amsshk.com/keys redirects to /?next=/keys (sign-in wall), so the page content cannot be read. KB has the app path (/opt/amsshk/app) and container name (amsshk-office), but no repo name for the keys page.
+- Ask 1: which repo or path holds the keys page code (the route and template for /keys in /opt/amsshk/app)? Please give the GitHub repo name, or confirm the server path, so it can be read.
+- Ask 2: can someone with shell access (you, or a person/agent you trust) run the commit? Either give git access to /opt/amsshk/app, or run the commit and deploy yourself. Required: keep all existing keys and integrations, no key values in the commit, and a commit id reported back.
+- Ahmed's answer: ____
