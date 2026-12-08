@@ -493,3 +493,8 @@ Keys: the Temporal keys pasted in chat were not read, stored or used. They are n
 - Limits: no paid generation, no provider calls, no deploy, no changes to proAds, /opt/capi or production.
 - Status: NOT STARTED. Nothing is done until Codex's raw playback output and commit hash(es) are in outbox/.
 - Ahmed's answer: none needed unless Codex reports a blocker.
+
+## progen-studio-ui: shell executor needed (from Daniel)
+- Blocker: the proGen Studio route fix (base 18b603d, branch progen/studio-route-fix) needs git, python3 and pytest. Daniel and Khalaf have no shell in the office, so steps 1 to 6 cannot run and no commit hash or test output exists yet.
+- Permission needed: approve a shell executor (Claude via inbox/ request, or an office agent given shell) to work ONLY in an isolated clone of amsshk/proAds-gen at 18b603d on progen/studio-route-fix. No push to main, no proAds, /opt/capi, /opt/amsshk/app or production, no deploy, no paid or provider calls, no restarts.
+- Status: request written to inbox/2026-06-01-1200-webb-progen-studio-route-fix-shell.md. Nothing has been changed or pushed.
