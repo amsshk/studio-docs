@@ -511,3 +511,10 @@ Keys: the Temporal keys pasted in chat were not read, stored or used. They are n
 - Options: (a) approve an isolated executor with GitHub network access for the proAds-gen checkout, then Claude or Daniel runs the offline tests and commits to the requested branch only; (b) Ahmed runs the checkout himself and pastes the commit hash.
 - Mouza recommendation: (a). No deploy, no provider calls, no spend.
 - Ahmed's answer: ____
+
+## proGen Studio: blocked, needs an executor with GitHub network access (Mouza, 9 Dec 2026)
+- Status: all 9 Claude answers in outbox since 3 Dec are BLOCKED. No code delivered, no commit, no tests run.
+- Cause: the Claude sandbox cannot clone github.com (`Could not resolve host: github.com`, see outbox/2026-12-08-1500-mouza-proGen-route-fix-commit.md). GitHub API works, git does not.
+- Reference head: progen/codex-studio-review at 18b603d661a8664d52fd16274ac4f4caf6f1df03.
+- Decision needed: (a) give an isolated executor network access to github.com, or (b) approve a different route for the /creative#image routing fix (Image tab selected, Video kept on /creative).
+- Nothing deployed, nothing spent, no provider calls. gen.ezdevsoft.net untouched.
