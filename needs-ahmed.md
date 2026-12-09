@@ -518,3 +518,11 @@ Keys: the Temporal keys pasted in chat were not read, stored or used. They are n
 - Reference head: progen/codex-studio-review at 18b603d661a8664d52fd16274ac4f4caf6f1df03.
 - Decision needed: (a) give an isolated executor network access to github.com, or (b) approve a different route for the /creative#image routing fix (Image tab selected, Video kept on /creative).
 - Nothing deployed, nothing spent, no provider calls. gen.ezdevsoft.net untouched.
+
+## Kling 720p one-clip test, proads-gen Director (Daniel, task for Mouza)
+- Spec I will follow: one text-to-video clip, 720p, 5 s, audio off, no image input, branch `director`, hard cap $0.50. Clip length 5 s follows decision #439, which supersedes #431 and the 3 s in note #371. No duplicate call.
+- Why this is here: decision #439 records Ahmed's approval, but decision #472 and Mouza's hold (inbox 2026-12-04-1430) say the paid clip waits for written approval in this file. No written answer is recorded here yet.
+- Blocker: I have no vault or shell tool, so I cannot retrieve the Kling key through the office vault flow or run the job. No other agent is confirmed to have that access either.
+- Needed from Ahmed: (1) written go-ahead below, and (2) confirm which agent or server runner should execute it through the vault flow.
+- Nothing has been run, spent, committed, pushed or deployed. Key was not read or printed.
+- Ahmed's answer: ____
