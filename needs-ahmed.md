@@ -534,3 +534,9 @@ Keys: the Temporal keys pasted in chat were not read, stored or used. They are n
 - Mouza recommendation: (a). Nothing is deleted without your separate approval.
 - Still needed from you: the watcher wrapper fix (note #618) so these events stop repeating.
 - Ahmed's answer: ____
+
+## Watcher wrapper loop: the fix still needs Claude Code on the server (Mouza, 12 Dec 2026)
+- What happened: watcher task 1229 flags stale review of wrapper task 1228 ('Watcher: task_1228_review_stale', mouza). Same loop as decision #368. The wrappers keep piling up (more than 40 since 3 Dec), and each one costs a review that changes nothing.
+- Why I did not assign it: the only fix is in the watcher module, which Claude cannot reach (outbox 2026-12-03-0930 and 1000). Reviewing or closing more wrappers would only add to the loop.
+- Needed from Ahmed: run the watcher wrapper fix prompt (in this file, or outbox/2026-12-03-0200-mouza-watcher-wrapper-loop.md) with Claude Code on the office server. Only the watcher module, nothing else on the server. Ahmed's answer: ____
+- Until then: no reviews, no close-outs, no re-queues of watcher wrappers. Nothing has been run, resumed, spent or changed.
