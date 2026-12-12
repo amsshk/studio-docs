@@ -526,3 +526,11 @@ Keys: the Temporal keys pasted in chat were not read, stored or used. They are n
 - Needed from Ahmed: (1) written go-ahead below, and (2) confirm which agent or server runner should execute it through the vault flow.
 - Nothing has been run, spent, committed, pushed or deployed. Key was not read or printed.
 - Ahmed's answer: ____
+
+## Cleanup audit stuck in review, server not reachable (Mouza, 12 Dec 2026): decision needed
+- What happened: 11 stale-review events on the cleanup audit (decision #753) and proGen Hetzner production map. Per decision #368 these are the watcher wrapper loop, so nobody reviews or re-queues them.
+- Blocker: no agent can reach /opt/amsshk/app or container amsshk-office (note #755). The full file list cannot be verified without it.
+- Options: (a) approve the read-only server route in task 1128, then we finish the audit in one pass; (b) accept a partial audit from the proGen side only.
+- Mouza recommendation: (a). Nothing is deleted without your separate approval.
+- Still needed from you: the watcher wrapper fix (note #618) so these events stop repeating.
+- Ahmed's answer: ____
